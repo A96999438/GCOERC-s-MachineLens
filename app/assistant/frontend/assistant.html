@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f1ea">
+    <meta name="description" content="MachineLens AI Assistant - Your intelligent mechanical workshop learning companion.">
+
+    <title>MachineLens AI Assistant | GCOERC</title>
+
+
+    <link rel="icon" type="image/png" href="assets/machinelens-favicon.png">
+    <link rel="apple-touch-icon" href="assets/machinelens-favicon.png">
+    
+    <link rel="stylesheet" href="assistant.css">
+</head>
+
+<body>
+<div class="app-shell">
+
+    <header class="topbar">
+        <a class="brand" href="#" aria-label="MachineLens home">
+            <img class="brand-logo" src="assets/machinelens-favicon.png" alt="MachineLens logo">
+            <div class="brand-content">
+                <h1>Machine<span>Lens</span></h1>
+                <p>AI WORKSHOP ASSISTANT</p>
+            </div>
+        </a>
+
+        <div class="header-center">
+            <span class="department-label">BY DEPARTMENT OF AI&DS</span>
+        </div>
+
+        <div class="header-right">
+            <div class="connection-status" id="connectionStatus">
+                <span class="status-dot"></span>
+                <span id="connectionText">Connecting...</span>
+            </div>
+
+            <a class="back-button" id="backButton" href="#" hidden title="Go back to the machine website">
+                <span>←</span>
+                <span class="back-text">Back to website</span>
+            </a>
+
+            <button class="new-chat-button" id="newChatButton" type="button" title="Start a new conversation">
+                <span class="new-chat-icon">+</span>
+                <span class="new-chat-text">New Chat</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-layout">
+
+        <section class="chat-panel">
+
+            <div class="chat-heading">
+                <div>
+                    <div class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        INTELLIGENT LEARNING
+                    </div>
+
+                    <h2>Your Workshop,<br><span>Understood.</span></h2>
+
+                    <p class="heading-description">
+                        Ask questions about workshop machines, components,
+                        operations, maintenance and safety.
+                    </p>
+                </div>
+
+                <div class="assistant-avatar">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-core">
+                        <img src="assets/machinelens-favicon.png" alt="">
+                    </div>
+                    <span class="avatar-pulse"></span>
+                </div>
+            </div>
+
+            <section class="messages-container" id="messagesContainer" aria-live="polite">
+                <div class="welcome-screen" id="welcomeScreen">
+                    <div class="welcome-icon">✦</div>
+                    <h3>How can I help you today?</h3>
+                    <p>
+                        I'm your MachineLens learning assistant.
+                        Explore the mechanical workshop with intelligent,
+                        documentation-based answers.
+                    </p>
+
+                    <div class="suggestion-grid">
+                        <button class="suggestion-card" data-question="What are the main components of a lathe machine?" type="button">
+                            <span class="suggestion-icon">01</span>
+                            <span>
+                                <strong>Machine Components</strong>
+                                <small>Explore machine parts and functions</small>
+                            </span>
+                            <span class="suggestion-arrow">→</span>
+                        </button>
+
+                        <button class="suggestion-card" data-question="Explain the working principle of a radial drilling machine." type="button">
+                            <span class="suggestion-icon">02</span>
+                            <span>
+                                <strong>Working Principles</strong>
+                                <small>Understand how machines operate</small>
+                            </span>
+                            <span class="suggestion-arrow">→</span>
+                        </button>
+
+                        <button class="suggestion-card" data-question="What maintenance should be performed on a surface grinder?" type="button">
+                            <span class="suggestion-icon">03</span>
+                            <span>
+                                <strong>Maintenance Guide</strong>
+                                <small>Learn maintenance practices</small>
+                            </span>
+                            <span class="suggestion-arrow">→</span>
+                        </button>
+
+                        <button class="suggestion-card" data-question="What safety precautions should be followed in the workshop?" type="button">
+                            <span class="suggestion-icon">04</span>
+                            <span>
+                                <strong>Workshop Safety</strong>
+                                <small>Learn safe operating practices</small>
+                            </span>
+                            <span class="suggestion-arrow">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="machine-context" id="machineContext" hidden>
+                    <span>⚙ Asking about</span> <b></b>
+                </div>
+
+                <div id="messageList" class="message-list"></div>
+            </section>
+
+            <div class="input-section">
+                <div class="input-wrapper">
+                    <textarea
+                        id="messageInput"
+                        placeholder="Ask anything about workshop machines..."
+                        rows="1"
+                        maxlength="1500"
+                        aria-label="Your question"
+                    ></textarea>
+
+                    <button
+                        id="sendButton"
+                        class="send-button"
+                        type="button"
+                        aria-label="Send message"
+                        disabled
+                    >
+                        ↑
+                    </button>
+                </div>
+
+                <div class="input-footer">
+                    <span>
+                        <span class="input-footer-dot"></span>
+                        Powered by MachineLens AI
+                    </span>
+                    <span>Enter to send · Shift + Enter for new line</span>
+                </div>
+            </div>
+
+        </section>
+
+        <aside class="info-panel">
+
+            <div class="info-card assistant-info">
+                <div class="info-card-heading">
+                    <span class="info-icon">✦</span>
+                    <span>ABOUT ASSISTANT</span>
+                </div>
+
+                <h3>Meet MachineLens AI</h3>
+                <p>
+                    Your intelligent learning companion for understanding
+                    mechanical workshop machines and their components.
+                </p>
+
+                <div class="feature-list">
+                    <div class="feature-item"><span class="feature-check">✓</span><span>College document-based answers</span></div>
+                    <div class="feature-item"><span class="feature-check">✓</span><span>Machine-specific information</span></div>
+                    <div class="feature-item"><span class="feature-check">✓</span><span>Maintenance and safety guidance</span></div>
+                    <div class="feature-item"><span class="feature-check">✓</span><span>AI-powered learning support</span></div>
+                </div>
+            </div>
+
+            <div class="info-card knowledge-card">
+                <div class="info-card-heading">
+                    <span class="info-icon">⌘</span>
+                    <span>KNOWLEDGE SOURCES</span>
+                </div>
+
+                <div class="knowledge-item">
+                    <div class="knowledge-symbol document-symbol">▤</div>
+                    <div>
+                        <strong>College Documentation</strong>
+                        <small>Workshop PDFs and specifications</small>
+                    </div>
+                </div>
+
+                <div class="knowledge-item">
+                    <div class="knowledge-symbol ai-symbol">✧</div>
+                    <div>
+                        <strong>General AI Knowledge</strong>
+                        <small>For machines without college PDFs</small>
+                    </div>
+                </div>
+
+                <div class="knowledge-note">
+                    <span>ⓘ</span>
+                    Answers indicate whether they are based on college
+                    documentation or general AI knowledge.
+                </div>
+            </div>
+
+            <div class="department-card">
+                <div class="department-decoration">AI&DS</div>
+                <div class="department-content">
+                    <span class="department-overline">DEVELOPED BY</span>
+                    <h3>Department of</h3>
+                    <h2>Artificial Intelligence<br>&amp; Data Science</h2>
+                    <div class="department-divider"></div>
+                    <p>Guru Gobind Singh College of Engineering and Research Centre</p>
+                    <span class="department-location">NASHIK · MAHARASHTRA</span>
+                </div>
+            </div>
+
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <span class="footer-brand">MachineLens AI</span>
+            <span class="footer-separator">|</span>
+            <span>Mechanical Workshop Learning Assistant</span>
+        </div>
+        <div>Developed by <strong>Department of AI&DS</strong></div>
+    </footer>
+
+</div>
+
+<script src="assistant.js"></script>
+</body>
+</html>

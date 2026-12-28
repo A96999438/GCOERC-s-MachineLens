@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link
+    rel="icon"
+    type="image/png"
+    href="{{ root ~ '/static/' ~ ('images/machinelens-favicon.png') }}"
+    >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MachineLens | Specifications | {{ machine_id }}</title>
+
+    <!-- Same global theme used by the whole website -->
+    <link rel="stylesheet" href="{{ root ~ '/static/' ~ ('css/global.css') }}">
+
+    <!-- IMPORTANT:
+         This is the exact header styling used by machine-lens.html.
+         Keeping this stylesheet here makes all four functionality pages
+         use the same MachineLens header. -->
+    <link rel="stylesheet" href="{{ root ~ '/static/' ~ ('css/machine-lens.css') }}">
+
+    <!-- Document-page-specific styling -->
+    <link rel="stylesheet" href="{{ root ~ '/static/' ~ ('css/documents.css') }}">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="ml-header">
+
+        <div class="ml-header-left">
+
+            <a href="{{ root }}/" class="ml-back-btn" aria-label="Back to machine">
+                <span>←</span>
+            </a>
+
+            <div class="ml-brand">
+
+                <img
+                    src="{{ root ~ '/static/' ~ ('images/machinelens-favicon.png') }}"
+                    alt="GCOERC MachineLens"
+                    class="ml-logo"
+                >
+
+                <div class="ml-brand-text">
+                    <span class="ml-brand-name">MachineLens</span>
+                    <span class="ml-brand-subtitle">
+                        GCOERC's Machine Intelligence
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="machine-badge">
+            <span class="status-dot"></span>
+            <span>{{ machine_name }}</span>
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="documents-page">
+
+        <div class="documents-container">
+
+            <section class="documents-header">
+
+                <div class="documents-eyebrow">
+                    MACHINE SPECIFICATIONS
+                </div>
+
+                <h1>
+                    Specifications of
+                    <span>{{ machine_id }}</span>
+                </h1>
+
+                <p>
+                    Select a machine to open its specification sheet - equipment details, technical specifications, operating instructions and use of the equipment.
+                </p>
+
+            </section>
+
+
+            <!-- ================= MACHINE LIST ================= -->
+
+            {% if documents %}
+
+            <div class="spec-toolbar">
+
+                <div class="spec-count">
+                    <span class="document-status-dot"></span>
+                    <span id="specCount">{{ documents|length }}</span>&nbsp;{{ machine_name }}s available
+                </div>
+
+                <input
+                    type="search"
+                    id="specSearch"
+                    class="spec-search"
+                    placeholder="Search by number or make..."
+                    aria-label="Search machines"
+                    autocomplete="off"
+                >
+
+            </div>
+
+            <section class="spec-grid">
+
+                {% for doc in documents %}
+
+                <a href="{{ root }}/specifications/{{ doc.id }}" class="spec-card" data-search="{{ (doc.label ~ ' ' ~ (doc.make or '') ~ ' ' ~ (doc.centres or '') ~ ' ' ~ (doc.motor or ''))|lower }}">
+
+                    <div class="spec-card-top">
+                        <span class="spec-card-icon">{{ '%02d'|format(loop.index) }}</span>
+                        <span class="spec-card-arrow">↗</span>
+                    </div>
+
+                    <h3>{{ doc.label }}</h3>
+
+                    {% if doc.make %}
+                    <dl class="spec-card-details">
+                        <div><dt>Make</dt><dd>{{ doc.make }}</dd></div>
+                        <div><dt>Centres</dt><dd>{{ doc.centres }}</dd></div>
+                        <div><dt>Motor</dt><dd>{{ doc.motor }}</dd></div>
+                    </dl>
+                    {% endif %}
+
+                    <div class="spec-card-action">
+                        VIEW SPECIFICATIONS <span>→</span>
+                    </div>
+
+                </a>
+
+                {% endfor %}
+
+            </section>
+
+            <div class="spec-empty" id="specNoMatch" hidden>
+                No machine matches your search.
+            </div>
+
+            {% else %}
+
+            <div class="spec-empty">
+                No specification PDFs found. Place the PDF files in
+                <code>documents/specifications/</code> and refresh this page.
+            </div>
+
+            {% endif %}
+
+
+            <div class="document-footer">
+
+                <span>
+                    <strong>GCOERC's MachineLens</strong>
+                    · {{ machine_id }}
+                </span>
+
+                <span>
+                    Machine specifications
+                </span>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script>
+        (function () {
+            var input = document.getElementById("specSearch");
+            if (!input) return;
+            var cards = document.querySelectorAll(".spec-card");
+            var count = document.getElementById("specCount");
+            var none = document.getElementById("specNoMatch");
+
+            input.addEventListener("input", function () {
+                var q = input.value.trim().toLowerCase();
+                var shown = 0;
+                cards.forEach(function (card) {
+                    var match = !q || card.dataset.search.indexOf(q) !== -1;
+                    card.style.display = match ? "" : "none";
+                    if (match) shown++;
+                });
+                count.textContent = shown;
+                none.hidden = shown !== 0;
+            });
+        })();
+    </script>
+
+    <script src="{{ root ~ '/static/' ~ ('js/agent-config.js') }}"></script>
+    <script src="{{ root ~ '/static/' ~ ('js/agent-fab.js') }}" defer></script>
+</body>
+</html>

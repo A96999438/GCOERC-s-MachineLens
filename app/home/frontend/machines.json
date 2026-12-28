@@ -1,0 +1,60 @@
+{
+  "machines": [
+    {
+      "id": "lathe",
+      "name": "Lathe Machine",
+      "category": "CENTRE LATHE MACHINE",
+      "url": "",
+      "image": "lathe.jpg",
+      "description": "Identify lathe components with AI, and browse 12 lathe specification sheets, maintenance and safety guides."
+    },
+    {
+      "id": "automatic-drilling",
+      "name": "Automatic Drilling Machine",
+      "category": "AUTOMATIC DRILLING MACHINE",
+      "url": "",
+      "image": "automatic-drilling.jpg",
+      "description": "Detect drilling machine parts, then read its specifications, functions, maintenance and safety guidance."
+    },
+    {
+      "id": "radial-drilling",
+      "name": "Radial Drilling Machine",
+      "category": "RADIAL DRILLING MACHINE",
+      "url": "",
+      "image": "radial-drilling.jpg",
+      "description": "Explore the radial arm, column and drilling head with real-time component detection and technical documents."
+    },
+    {
+      "id": "shaper",
+      "name": "Shaper Machine",
+      "category": "SHAPER MACHINE",
+      "url": "",
+      "image": "shaper.jpg",
+      "description": "Recognise ram, tool head, table and more, with specifications, maintenance and safety information."
+    },
+    {
+      "id": "surface-grinder",
+      "name": "Surface Grinding Machine",
+      "category": "SURFACE GRINDING MACHINE",
+      "url": "",
+      "image": "surface-grinder.jpg",
+      "description": "Identify grinder components, and learn operation, maintenance and precautions for safe grinding."
+    },
+    {
+      "id": "vertical-milling",
+      "name": "Vertical Milling Machine",
+      "category": "VERTICAL MILLING MACHINE",
+      "url": "",
+      "image": "vertical-milling.jpg",
+      "description": "Detect milling machine parts with MachineLens and open its specifications, maintenance and safety guides."
+    },
+    {
+      "id": "power-hack-saw",
+      "name": "Power Hack Saw Machine",
+      "category": "POWER HACK SAW MACHINE",
+      "url": "",
+      "image": "power-hack-saw.jpg",
+      "description": "Identify the frame, blade, vice and drive parts with AI, then read its specifications, maintenance and safety guides."
+    }
+  ]
+}

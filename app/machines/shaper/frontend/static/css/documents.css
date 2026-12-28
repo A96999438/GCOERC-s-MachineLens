@@ -1,0 +1,70 @@
+/* Specification, maintenance and safety document pages */
+
+.documents-page { min-height: calc(100vh - 72px); padding: 40px 24px 64px; }
+.documents-container { width: min(1180px, 100%); margin: 0 auto; }
+.documents-header { margin-bottom: 28px; padding-bottom: 24px; border-bottom: 1px solid var(--line-strong); }
+.documents-eyebrow { display: block; margin-bottom: 12px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); }
+.documents-header h1 { font-size: clamp(1.9rem, 4vw, 2.9rem); line-height: 1.08; letter-spacing: -1px; }
+.documents-header h1 span { color: var(--accent); }
+.documents-header p { max-width: 760px; margin-top: 14px; color: var(--ink-2); line-height: 1.7; }
+
+.document-toolbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 14px; padding: 12px 16px;
+    border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface);
+}
+.document-toolbar-left { display: flex; align-items: center; gap: 11px; min-width: 0; }
+.document-status-dot { width: 8px; height: 8px; flex: 0 0 auto; border-radius: 50%; background: var(--accent); }
+.document-file-name { font-family: var(--font-mono); font-size: .82rem; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.document-actions { display: flex; gap: 8px; }
+.document-action {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 0 14px;
+    border: 1px solid var(--ink); border-radius: var(--radius); background: transparent; color: var(--ink);
+    font-size: .8rem; font-weight: 500; transition: background .2s, color .2s;
+}
+.document-action:hover { background: var(--ink); color: var(--surface); }
+.document-viewer-card { overflow: hidden; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); }
+.document-viewer { display: block; width: 100%; height: min(78vh, 900px); min-height: 620px; border: 0; background: #fff; }
+.document-footer { display: flex; justify-content: space-between; gap: 15px; margin-top: 14px; color: var(--ink-3); font-family: var(--font-mono); font-size: .74rem; }
+.document-footer strong { color: var(--ink-2); font-weight: 500; }
+
+@media (max-width: 700px) {
+    .documents-page { padding: 24px 14px 40px; }
+    .document-toolbar { align-items: flex-start; flex-direction: column; }
+    .document-actions { width: 100%; }
+    .document-action { flex: 1; }
+    .document-viewer { height: 72vh; min-height: 500px; }
+    .document-footer { align-items: flex-start; flex-direction: column; }
+}
+
+/* Lathe specification list */
+.spec-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 18px; }
+.spec-search {
+    width: min(320px, 100%); min-height: 40px; padding: 0 14px; border: 1px solid var(--line-strong); border-radius: var(--radius);
+    background: var(--surface); color: var(--ink); font: inherit; font-size: .88rem; outline: none;
+}
+.spec-search::placeholder { color: var(--ink-3); }
+.spec-search:focus { border-color: var(--accent); }
+.spec-count { display: inline-flex; align-items: center; gap: 10px; color: var(--ink-2); font-family: var(--font-mono); font-size: .8rem; }
+.spec-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+.spec-card {
+    display: flex; flex-direction: column; gap: 14px; padding: 20px; color: inherit;
+    border: 1px solid var(--line); border-top: 3px solid var(--ink); border-radius: var(--radius); background: var(--surface);
+    transition: border-color .2s, background .2s, transform .2s;
+}
+.spec-card:hover { background: #fff; border-color: var(--line-strong); border-top-color: var(--accent); transform: translateY(-2px); }
+.spec-card-top { display: flex; align-items: baseline; justify-content: space-between; }
+.spec-card-icon { font-family: var(--font-mono); font-size: 13px; letter-spacing: 1px; color: var(--accent); }
+.spec-card-arrow { color: var(--ink-3); transition: transform .2s, color .2s; }
+.spec-card:hover .spec-card-arrow { color: var(--accent); transform: translateX(3px); }
+.spec-card h3 { font-size: 1.2rem; }
+.spec-card-details { display: grid; gap: 7px; margin: 0; }
+.spec-card-details div { display: flex; justify-content: space-between; gap: 12px; font-size: .8rem; padding-bottom: 6px; border-bottom: 1px dotted var(--line-strong); }
+.spec-card-details dt { color: var(--ink-3); }
+.spec-card-details dd { margin: 0; color: var(--ink); text-align: right; }
+.spec-card-action { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 12px; font-family: var(--font-mono); font-size: .72rem; letter-spacing: .08em; }
+.spec-card:hover .spec-card-action { color: var(--accent); }
+.spec-back-link { display: inline-block; margin-bottom: 14px; color: var(--ink-2); font-size: .85rem; font-weight: 500; }
+.spec-back-link:hover { color: var(--accent); }
+.spec-empty { padding: 28px; border: 1px dashed var(--line-strong); border-radius: var(--radius); color: var(--ink-2); line-height: 1.7; }
+.spec-empty code { font-family: var(--font-mono); color: var(--accent-dark); }
+@media (max-width: 700px) { .spec-grid { grid-template-columns: 1fr; } }

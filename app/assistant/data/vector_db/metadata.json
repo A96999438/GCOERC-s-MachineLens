@@ -1,0 +1,1090 @@
+[
+  {
+    "text": "VERTICAL MILLING MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nFunctions & Maintenance\nMachine functions, operation and recommended maintenance practices for the vertical milling\nmachine\nUnderstand machine functions, operation and recommended maintenance practices.\n1. Main Parts and Their Functions\nPart\nFunction\nBase and column\nRigid cast-iron foundation and vertical housing that carry the knee and the\nspindle head and absorb cutting forces.\nKnee\nSlides up and down the column and carries the saddle and table; sets the height\nof the job.\nSaddle\nSits on the knee and moves the table in the cross direction.\nTable\n1270 x 260 mm table with three 18 mm T slots; carries the vice or job and travels\n750 x 700 x 270 mm in three directions.\nVertical head\nCarries the vertical spindle; it can be swivelled ± 45° to mill angular surfaces.\nSpindle\nHolds and rotates the cutter; MT 5 taper; 18 speeds from 40 to 1900 RPM.",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "m in three directions.\nVertical head\nCarries the vertical spindle; it can be swivelled ± 45° to mill angular surfaces.\nSpindle\nHolds and rotates the cutter; MT 5 taper; 18 speeds from 40 to 1900 RPM.\nSpeed gearbox\nGives the 18 spindle speeds through gear and lever selection.\nMain motor\n7.5 HP motor that drives the spindle.\nFeed motor\n1.5 HP motor that drives the automatic table feeds.\nVice\nClamped on the table to hold the job firmly.\nDraw bar and tool\nholders\nPull the cutter or arbor into the spindle taper and lock it (cutters up to 200 mm\ncapacity).\n2. Operations Performed\nOperation\nDescription\nFace milling\nMachining large flat surfaces with a face mill or fly cutter.\nEnd milling\nMachining steps, shoulders, pockets and contours with an end mill.\nSlot and keyway cutting\nProducing slots and keyways with a slot drill or slotting cutter.\nAngular milling\nSurfaces at an angle, by swivelling the head up to ± 45°.\nIrregular surfaces",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "ith an end mill.\nSlot and keyway cutting\nProducing slots and keyways with a slot drill or slotting cutter.\nAngular milling\nSurfaces at an angle, by swivelling the head up to ± 45°.\nIrregular surfaces\nShaping curved and irregular profiles by controlled table movements.\nGear cutting\nCutting gear teeth with a form cutter and dividing head.\nDrilling and boring\nHoles made with the spindle, feeding with the table or quill.",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "VERTICAL MILLING MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\n3. Typical Cutting Parameters (HSS Cutter)\nWork material\nCutting speed (m/min)\nFeed per tooth (mm)\nMild steel\n20 - 30\n0.05 - 0.15\nCast iron\n15 - 25\n0.10 - 0.20\nBrass / Bronze\n40 - 60\n0.10 - 0.20\nAluminium\n60 - 150\n0.10 - 0.25\nFormulae: RPM = (Cutting speed x 1000) / (3.14 x Cutter diameter in mm). Table feed (mm/min) =\nFeed per tooth x Number of teeth x RPM. Example: 25 m/min with a 100 mm cutter gives about 80\nRPM; with 4 teeth at 0.1 mm per tooth the feed is about 32 mm/min.\n4. Basic Operating Procedure\n1\nInspect the machine, guards and emergency stop; clean the table, vice and spindle taper.\n2\nFit the vice and the job firmly on the table; make sure the cutter will clear the vice.\n3\nFit the cutter properly (clean taper, draw bar tight) and check it runs true.\n4\nIf angular work is needed, swivel the head to the angle and lock it.\n5",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "ble; make sure the cutter will clear the vice.\n3\nFit the cutter properly (clean taper, draw bar tight) and check it runs true.\n4\nIf angular work is needed, swivel the head to the angle and lock it.\n5\nStop the spindle and select the speed and feed for the material and cutter.\n6\nTouch the cutter to the work to set zero, then set the depth of cut.\n7\nStart the spindle (and coolant), engage the feed and take a trial cut.\n8\nStop the machine before measuring; finish with a light cut; clean the machine afterwards.\n5. Maintenance Schedule\nFrequency\nTask\nDaily (before use)\nCheck gearbox oil level; oil the knee, saddle and table ways; clean chips; check the\ndraw bar and cutter; test the emergency stop.\nDaily (after use)\nRemove chips with a brush (never compressed air); wipe the table and vice; lower\nthe knee slightly.\nWeekly\nGrease the elevating screw and feed screws; check the vice jaws; check belt and\nclutch condition.\nMonthly",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "with a brush (never compressed air); wipe the table and vice; lower\nthe knee slightly.\nWeekly\nGrease the elevating screw and feed screws; check the vice jaws; check belt and\nclutch condition.\nMonthly\nAdjust gibs of the knee, saddle and table; check backlash in the feed screws; check\nthe head swivel lock and scale; inspect cables.\nEvery 6 months\nChange gearbox oil (ISO VG 68); check spindle bearings and runout; clean or\nreplace filters.\nYearly\nLevel the machine; check the spindle is square to the table and the table is parallel\nto its travel; professional service.",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "VERTICAL MILLING MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 3\n6. Recommended Lubrication\nPoint\nLubricant\nInterval\nSpeed gearbox\nISO VG 68 gear oil\nCheck daily, change every 6\nmonths\nKnee, saddle and table ways\nWay oil ISO VG 68\nDaily\nElevating and feed screws\nLithium grease NLGI-2\nWeekly\nSpindle bearings\nAs per OEM manual\nAs per OEM manual\nCoolant (if used)\nSoluble oil emulsion (5 - 8%)\nReplace every 4 - 6 weeks\n7. Common Problems and Remedies\nProblem\nLikely cause\nRemedy\nChatter marks\nLoose gibs, long cutter overhang,\nwrong speed\nAdjust gibs; shorten the cutter; change\nspeed or feed\nPoor surface finish\nDull cutter, feed too high\nResharpen or replace the cutter;\nreduce feed\nCutter breaks\nExcess feed or depth, chips packing\nReduce feed and depth; clear chips;\nuse coolant\nCutter pulls out or slips\nDraw bar loose, dirty taper\nTighten the draw bar; clean the MT 5\ntaper\nSize errors",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "breaks\nExcess feed or depth, chips packing\nReduce feed and depth; clear chips;\nuse coolant\nCutter pulls out or slips\nDraw bar loose, dirty taper\nTighten the draw bar; clean the MT 5\ntaper\nSize errors\nBacklash in feed screws, loose gibs\nTake up backlash; adjust gibs;\napproach from one direction\nMotor trips\nHeavy cut, low voltage\nReduce depth of cut; check supply",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "VERTICAL MILLING MACHINE  |  SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nSafety & Precautions\nEssential safety guidelines and precautions for vertical milling machine operation\nWARNING: A rotating milling cutter has many sharp cutting edges and can cut or pull in hands, hair\nand clothing instantly. Never operate the machine without training and authorisation.\n1. Personal Protective Equipment (PPE)\n•\nWhite safety goggles - always worn; chips fly at high speed.\n•\nClose-fitting clothing - sleeves rolled above the elbow or buttoned at the wrist.\n•\nSafety shoes with steel toe caps to protect against falling jobs and cutters.\n•\nHair tied back or covered with a cap.\n•\nNo rings, watches, bracelets, necklaces or ties while the spindle is rotating.\n•\nGloves only for handling the machined job or the cutter after the machine has stopped.\n2. Before Starting the Machine\n•",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "o rings, watches, bracelets, necklaces or ties while the spindle is rotating.\n•\nGloves only for handling the machined job or the cutter after the machine has stopped.\n2. Before Starting the Machine\n•\nCheck the guards, emergency stop and head and table locks are in place and working.\n•\nFit the job firmly in the vice; never hold the job by hand.\n•\nFit the milling cutter properly - clean taper, draw bar tight - and check it is sharp and undamaged.\n•\nRemove any wrench, draw-bar handle or key from the machine before switching on.\n•\nMake sure the cutter clears the vice and table clamps at the start and end of the cut.\n•\nSelect the speed and feed with the spindle stopped.\n•\nKeep the floor clean and clear around the machine.\n3. During Operation\n•\nKeep hands, hair and clothing away from the rotating cutter.\n•\nNever touch the cutter, and never reach over it while it is rotating.\n•\nDo not change speed, remove the job or measure while the spindle is rotating.\n•",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "r and clothing away from the rotating cutter.\n•\nNever touch the cutter, and never reach over it while it is rotating.\n•\nDo not change speed, remove the job or measure while the spindle is rotating.\n•\nNever remove chips by hand or with compressed air; stop the machine and use a brush or hook.\n•\nFeed the job against the cutter rotation (conventional milling) unless the machine is fitted for climb\nmilling.\n•\nKeep clear of the moving table and knee to avoid pinch points.\n•\nDo not leave the machine running unattended.\n4. After Operation\n•\nSwitch off the machine and wait until the spindle stops completely.\n•\nRemove the cutter and the job carefully; both may be hot and sharp (wear gloves now).\n•\nClean the machine and vice, dispose of chips properly and lubricate the slides.\n•\nSwitch off the main supply and report any fault to the supervisor.",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "VERTICAL MILLING MACHINE  |  SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\n5. Hazards and Preventive Measures\nHazard\nPossible injury\nPrevention\nRotating cutter\nDeep cuts, amputation\nKeep hands clear; guards in place; stop before\ntouching\nEntanglement in the spindle\nSevere injury\nNo loose clothing or jewellery; tie hair\nFlying chips\nEye injury, cuts\nWhite goggles; chip guard; never clear chips by\nhand\nJob loosening in the vice\nImpact, cutter breakage\nClamp firmly; check the vice and T-slot bolts\nBroken or loose cutter\nFlying fragments, cuts\nCheck cutter and draw bar; correct feed and\nspeed\nHeavy vice or work pieces\nBack injury, crushed foot\nUse a hoist; wear safety shoes; lift as a team\nElectric shock\nBurns, fatality\nCheck earthing; dry hands; keep cables intact\nSlips and falls\nFractures, bruises\nKeep the floor free of oil, coolant and chips\n6. Safety Signs and Their Meaning\nColour\nMeaning\nExample\nRed",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "s, fatality\nCheck earthing; dry hands; keep cables intact\nSlips and falls\nFractures, bruises\nKeep the floor free of oil, coolant and chips\n6. Safety Signs and Their Meaning\nColour\nMeaning\nExample\nRed\nProhibition / emergency stop\nDo not operate; emergency stop button\nYellow\nWarning / caution\nRotating cutter; moving table\nBlue\nMandatory action\nWear goggles; wear safety shoes\nGreen\nSafe condition / first aid\nFirst-aid box; emergency exit\n7. Emergency Procedure\n1\nPress the emergency stop button immediately.\n2\nSwitch off the main power supply.\n3\nProvide first aid and call for help; do not move a seriously injured person unless there is danger.\n4\nInform the supervisor and report the incident in the accident register.\n5\nIn case of fire, use a CO2 or dry powder extinguisher; never use water on electrical or oil fires.\nGolden rule: If you are not sure how to do something safely, stop the machine and ask before you\nproceed.",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "VERTICAL MILLING MACHINE  |  MACHINE SPECIFICATIONS\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nVertical Milling Machine - technical specifications and important information\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Vertical Milling Machine\n•\nName of supplier: Sun Ice Cold Storage Pvt. Ltd., Mumbai\n•\nDate of purchase: 29/08/2012\n•\nDept DSR No.: 03 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/002/VMM-1/1 (DSR Pg. No. 003)\n2. Technical Specifications\n•\nModel: Robbknm, Russia\n•\nBed size: 1330 x 320 mm\n•\nNumber of speeds: 18\n•\nSpindle speed range: 40 - 1900 RPM\n•\nHead swivel angle: ± 45°\n•\nTable size: 1270 x 260 mm\n•\nTable travel: 750 x 700 x 270 mm\n•\nNumber of T slots: 3\n•\nWidth of T slots: 18 mm\n•\nMilling cutter capacity: 200 mm\n•\nOverall dimensions: 2480 x 1720 x 1980 mm\n•",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": ": ± 45°\n•\nTable size: 1270 x 260 mm\n•\nTable travel: 750 x 700 x 270 mm\n•\nNumber of T slots: 3\n•\nWidth of T slots: 18 mm\n•\nMilling cutter capacity: 200 mm\n•\nOverall dimensions: 2480 x 1720 x 1980 mm\n•\nMain motor capacity: 7.5 HP\n•\nFeed motor capacity: 1.5 HP\n•\nSpindle taper: MT 5\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the vice.\n3\nEnsure proper fitting of the milling cutter before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nIt is used in shaping flat and irregular surfaces. Aside from this main function, the milling machine\ncan also perform other tasks such as planing, cutting gears, and producing slots.",
+    "machine_type": "vertical_milling",
+    "machine_name": "Vertical Milling Machine",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "SURFACE GRINDER MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nFunctions & Maintenance\nMachine functions, operation and recommended maintenance practices for the surface grinder\nmachine\nUnderstand machine functions, operation and recommended maintenance practices.\n1. Main Parts and Their Functions\nPart\nFunction\nBase\nHeavy cast-iron foundation that carries the column and table and absorbs\nvibration.\nColumn\nVertical member that carries the wheel head and guides its up-and-down\n(down-feed) movement.\nWheel head\nHouses the grinding wheel spindle and its bearings; can be swivelled +/- 90°\nfor angular grinding.\nGrinding wheel\nAbrasive wheel that removes a very small amount of material to give a\nsmooth, accurate flat surface.\nWheel guard\nCovers the wheel to contain sparks and fragments and to direct coolant.\nTable\n600 x 250 mm table that carries the workpiece and moves to and fro under the\nwheel.\nMagnetic chuck",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "t surface.\nWheel guard\nCovers the wheel to contain sparks and fragments and to direct coolant.\nTable\n600 x 250 mm table that carries the workpiece and moves to and fro under the\nwheel.\nMagnetic chuck\nUsually fitted on the table to hold ferrous workpieces without clamps.\nSaddle / cross feed\nMoves the table across the wheel so that the full width of the job is ground.\nHand-wheels and reversing\ndogs\nSet the down-feed, cross feed and the length of the table stroke.\nGrinding wheel motor\n2 HP motor that rotates the grinding wheel.\nFeed motor\n2 HP motor for the feed (table / cross-feed) drive.\nCoolant system\n1 HP coolant motor and pump supply coolant through the nozzle to cool the\nwork and wash away swarf.\n2. Operations Performed\nOperation\nDescription\nFlat surface grinding\nRemoves surface roughness and gives a smooth, flat finish (main use of the\nmachine).\nFinish grinding\nFinal light passes for close size tolerance and fine surface finish.\nStep and shoulder grinding",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "ng\nRemoves surface roughness and gives a smooth, flat finish (main use of the\nmachine).\nFinish grinding\nFinal light passes for close size tolerance and fine surface finish.\nStep and shoulder grinding\nGrinding steps and shoulders using the edge of a dressed wheel.\nAngular grinding\nWheel head is swivelled, or the job is set at an angle, to grind inclined faces.\nSlot and form grinding\nWheel is dressed to a required profile to grind slots or shaped surfaces.",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "SURFACE GRINDER MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\nOperation\nDescription\nTool sharpening\nGrinding flat faces of cutting tools and gauges.\n3. Wheel Selection Guide\nWork material\nAbrasive\nRemarks\nMild and alloy steels\nAluminium oxide\nMost common choice for steels\nHardened tool steels\nWhite aluminium oxide\nSofter grade; cool-cutting, less burning\nCast iron, brass, aluminium\nSilicon carbide\nUse a coarser, more open wheel for soft\nmetals\nCarbide tools\nSilicon carbide / diamond\nUse a diamond wheel for best results\n4. Typical Grinding Parameters\nStage\nDown-feed (depth)\nRemarks\nRoughing\n0.02 - 0.05 mm per pass\nKeep the cross feed at about half the wheel width\nFinishing\n0.005 - 0.01 mm per pass\nUse a freshly dressed wheel and plenty of coolant\nSpark-out\nNo further down-feed\nTake 1 - 2 passes until sparks stop\nWheel speed: V = (3.14 x D x N) / 60000 m/s, with D in mm and N in RPM. Example: a 200 mm wheel",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "dressed wheel and plenty of coolant\nSpark-out\nNo further down-feed\nTake 1 - 2 passes until sparks stop\nWheel speed: V = (3.14 x D x N) / 60000 m/s, with D in mm and N in RPM. Example: a 200 mm wheel\nat 2800 RPM runs at about 29 m/s. Never exceed the maximum RPM marked on the wheel.\n5. Basic Operating Procedure\n1\nInspect the machine and guards; check the wheel for cracks (ring test) and that its marked maximum\nspeed is suitable.\n2\nClean the table and magnetic chuck and make sure the work surface is free of oil, burrs and dirt.\n3\nPlace the workpiece on the chuck, switch the magnet on and check that the work is held firmly.\n4\nSet the table stroke length with the reversing dogs and set the cross-feed limits.\n5\nDress the wheel with a diamond dresser if it is glazed, loaded or out of shape.\n6\nStart the wheel and coolant; bring the wheel down until it just touches the work (first sparks).\n7\nTake light passes with proper feed and speed; finish with spark-out passes.\n8",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "ded or out of shape.\n6\nStart the wheel and coolant; bring the wheel down until it just touches the work (first sparks).\n7\nTake light passes with proper feed and speed; finish with spark-out passes.\n8\nStop the wheel, switch off the magnet, remove and measure the job; clean the machine.\n6. Maintenance Schedule\nFrequency\nTask\nDaily (before use)\nCheck oil levels and lubricate the ways; clean the table and magnetic chuck; check\ncoolant level and flow; check the wheel and guard; test the emergency stop.",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "SURFACE GRINDER MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 3\nFrequency\nTask\nDaily (after use)\nWipe off coolant and swarf; clean the chuck; move the wheel clear of the table;\nswitch off coolant and power.\nWeekly\nClean the coolant tank and filter; check wheel flanges and nut; check belt condition;\noil the hand-wheel screws.\nMonthly\nCheck slide and gib play; check spindle bearing temperature and noise; inspect\nelectrical cables and switches.\nEvery 6 months\nReplace coolant and clean the tank; grease spindle bearings as per the OEM\nmanual; check wheel balance and spindle runout.\nYearly\nLevel the machine; check table flatness and squareness to the wheel; regrind the\nmagnetic chuck if worn; professional service.\n7. Recommended Lubrication\nPoint\nLubricant\nInterval\nTable and saddle ways\nWay oil ISO VG 68\nDaily\nColumn ways and down-feed\nscrew\nWay oil ISO VG 68 / grease NLGI-2\nDaily / weekly\nWheel spindle bearings",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "Recommended Lubrication\nPoint\nLubricant\nInterval\nTable and saddle ways\nWay oil ISO VG 68\nDaily\nColumn ways and down-feed\nscrew\nWay oil ISO VG 68 / grease NLGI-2\nDaily / weekly\nWheel spindle bearings\nAs per OEM manual (spindle oil or\ngrease)\nAs per OEM manual\nHand-wheel screws\nLithium grease NLGI-2\nWeekly\nCoolant\nGrinding coolant (soluble oil emulsion)\nReplace every 4 - 6 weeks\n8. Common Problems and Remedies\nProblem\nLikely cause\nRemedy\nChatter marks\nWheel out of balance or glazed, loose\nspindle or table\nBalance and dress the wheel; check\nbearings and gibs\nBurn marks on work\nToo much down-feed, loaded wheel, low\ncoolant\nReduce depth; dress the wheel;\nincrease coolant\nScratches on surface\nDirty coolant, loose abrasive grains\nClean coolant; re-dress the wheel;\nclean the work\nWork not flat or parallel\nDirt on the chuck, worn table or chuck\nClean the chuck; check wear; regrind\nthe chuck\nWheel glazes or loads\nquickly\nWheel too hard or wrong type\nUse a softer or more open wheel;",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "not flat or parallel\nDirt on the chuck, worn table or chuck\nClean the chuck; check wear; regrind\nthe chuck\nWheel glazes or loads\nquickly\nWheel too hard or wrong type\nUse a softer or more open wheel;\ndress more often\nMotor trips\nHeavy cut, low voltage\nReduce down-feed; check supply",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "SURFACE GRINDER MACHINE  |  SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nSafety & Precautions\nEssential safety guidelines and precautions for surface grinder machine operation\nWARNING: A grinding wheel turns at very high speed. A damaged or overspeed wheel can burst and\nthrow fragments with great force. Never operate the machine without training and authorisation.\n1. Personal Protective Equipment (PPE)\n•\nWhite safety goggles - always worn; add a face shield for heavy grinding.\n•\nClose-fitting clothing - sleeves rolled above the elbow or buttoned at the wrist.\n•\nSafety shoes with steel toe caps to protect against falling jobs.\n•\nHair tied back or covered with a cap.\n•\nNo gloves, rings, watches, bracelets, necklaces or ties near the rotating wheel.\n•\nDust mask and ear protection when grinding dry or for long periods.\n2. Before Starting the Machine\n•",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "d with a cap.\n•\nNo gloves, rings, watches, bracelets, necklaces or ties near the rotating wheel.\n•\nDust mask and ear protection when grinding dry or for long periods.\n2. Before Starting the Machine\n•\nCheck that the wheel guard, emergency stop and coolant guards are in place and working.\n•\nInspect the wheel for cracks or damage and do a ring test; never use a cracked or chipped wheel.\n•\nMake sure the wheel's marked maximum speed is not below the spindle speed.\n•\nAfter fitting a new wheel, run it with the guard in place for about one minute while standing clear.\n•\nClean the table and chuck and ensure the work surface is oil free.\n•\nFix and position the workpiece securely; check that the magnetic chuck is holding it firmly.\n•\nKeep the wheel clear of the work before starting; remove flammable materials from the area.\n3. During Operation\n•\nStand to the side of the wheel, never in line with its rotation.\n•\nBring the wheel down slowly to the work; never let it strike the job suddenly.\n•",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "able materials from the area.\n3. During Operation\n•\nStand to the side of the wheel, never in line with its rotation.\n•\nBring the wheel down slowly to the work; never let it strike the job suddenly.\n•\nUse proper feed and speed and light passes; avoid excessive depth of cut.\n•\nUse coolant to prevent burning and to keep dust down.\n•\nDo not measure, adjust or clean the workpiece while the wheel is rotating.\n•\nKeep hands and clothing away from the wheel, table and reversing dogs.\n•\nDo not stop the wheel by hand or by pressing the job against it.\n•\nDo not leave the machine running unattended.\n4. After Operation\n•\nMove the wheel clear of the work and switch off the wheel and coolant.\n•\nWait until the wheel stops completely; then switch off the magnetic chuck and remove the job (it may\nbe hot).\n•\nClean the machine and chuck, dispose of swarf properly and lubricate the ways.",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "SURFACE GRINDER MACHINE  |  SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\n•\nSwitch off the main supply and report any fault, noise or wheel damage to the supervisor.\n5. Hazards and Preventive Measures\nHazard\nPossible injury\nPrevention\nWheel burst\nSevere injury, fatality\nRing test; never exceed marked RPM; keep\nguard in place; stand to the side\nFlying sparks and abrasive\nparticles\nEye injury, burns\nWhite goggles or face shield; keep area free of\nflammables\nWorkpiece released from\nchuck\nImpact, cuts\nCheck magnet holding; clean chuck; support tall\nor thin work\nContact with the rotating\nwheel\nAbrasions, cuts\nKeep hands clear; use guards; no measuring\nwhile running\nGrinding dust and mist\nBreathing problems\nUse coolant, extraction and a dust mask\nNoise\nHearing loss\nWear ear protection\nElectric shock\nBurns, fatality\nCheck earthing; dry hands; keep cables and\ncoolant pump wiring intact\nWet floor from coolant\nSlips and falls",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "tion and a dust mask\nNoise\nHearing loss\nWear ear protection\nElectric shock\nBurns, fatality\nCheck earthing; dry hands; keep cables and\ncoolant pump wiring intact\nWet floor from coolant\nSlips and falls\nWipe spills at once; keep the floor clean and dry\n6. Safety Signs and Their Meaning\nColour\nMeaning\nExample\nRed\nProhibition / emergency stop\nDo not operate; emergency stop button\nYellow\nWarning / caution\nRotating wheel; hot surface\nBlue\nMandatory action\nWear goggles; wear ear protection\nGreen\nSafe condition / first aid\nFirst-aid box; emergency exit\n7. Emergency Procedure\n1\nPress the emergency stop button immediately.\n2\nSwitch off the main power supply.\n3\nProvide first aid and call for help; do not move a seriously injured person unless there is danger.\n4\nInform the supervisor and report the incident in the accident register.\n5\nIn case of fire, use a CO2 or dry powder extinguisher; never use water on electrical or oil fires.",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "unless there is danger.\n4\nInform the supervisor and report the incident in the accident register.\n5\nIn case of fire, use a CO2 or dry powder extinguisher; never use water on electrical or oil fires.\nGolden rule: If you are not sure how to do something safely, stop the machine and ask before you\nproceed.",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "SURFACE GRINDER MACHINE  |  MACHINE SPECIFICATIONS\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nSurface Grinder Machine - technical specifications and important information\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Surface Grinder Machine\n•\nName of supplier: Sun Ice Cold Storage Pvt. Ltd., Mumbai\n•\nDate of purchase: 29/08/2012\n•\nDept DSR No.: 04 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/003/SGM-1/1 (DSR Pg. No. 004)\n2. Technical Specifications\n•\nModel: Graissage Machine Tools\n•\nTable size: 600 x 250 mm\n•\nWorking height: 1100 mm\n•\nWheel swivel angle: +/- 90°\n•\nGrinding wheel motor: 2 HP\n•\nFeed motor: 2 HP\n•\nCoolant motor: 1 HP\n•\nFloor space: 1200 x 1250 mm\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "ivel angle: +/- 90°\n•\nGrinding wheel motor: 2 HP\n•\nFeed motor: 2 HP\n•\nCoolant motor: 1 HP\n•\nFloor space: 1200 x 1250 mm\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure fixing and positioning of the workpiece.\n3\nUse proper feed and speed for better finish.\n4\nEnsure the work surface to be oil free.\n5\nUse white goggles for eye protection.\n4. Use of the Equipment\n•\nTo remove the surface roughness and produce a smooth finish on flat surfaces.",
+    "machine_type": "surface_grinder",
+    "machine_name": "Surface Grinder",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "SHAPER MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nFunctions & Maintenance\nMachine functions, operation and recommended maintenance practices for the shaper machine\nUnderstand machine functions, operation and recommended maintenance practices.\n1. Main Parts and Their Functions\nPart\nFunction\nBase\nHeavy cast-iron foundation that supports the column and absorbs vibration.\nColumn\nHollow housing on the base that contains the drive motor, gearbox and the\nquick-return mechanism.\nRam\nReciprocating member that carries the tool head; the cutting stroke is forward, the\nreturn stroke is quicker (up to 400 mm stroke).\nTool head\nMounted on the ram; holds the tool slide and can be swivelled +/- 45° for angular\ncuts.\nTool post and slide\nHolds the tool; its 80 mm travel is used to set the depth of cut.\nClapper box\nLets the tool lift slightly on the return stroke so that the tool edge and work are not\nrubbed.\nCross rail",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "post and slide\nHolds the tool; its 80 mm travel is used to set the depth of cut.\nClapper box\nLets the tool lift slightly on the return stroke so that the tool edge and work are not\nrubbed.\nCross rail\nMoves up and down on the column (520 mm) to suit the job height.\nSaddle and table\nThe saddle traverses across (750 mm) and carries the 620 x 350 mm table with\nthree 16 mm T slots.\nVice\nClamped on the table to hold the workpiece firmly.\nStroke adjuster\nSets the length and position of the ram stroke to suit the job.\nMain motor\n7.5 HP motor that drives the ram through the gearbox.\n2. Operations Performed\nOperation\nDescription\nHorizontal surfaces\nMachining flat horizontal surfaces by traversing the table between cutting\nstrokes.\nVertical surfaces\nCutting vertical faces and shoulders by feeding the tool down with the tool\nslide.\nAngular surfaces\nInclined faces cut with the tool head swivelled up to +/- 45°.\nSlots, keyways and grooves\nCutting slots and keyways with a narrow tool.",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "by feeding the tool down with the tool\nslide.\nAngular surfaces\nInclined faces cut with the tool head swivelled up to +/- 45°.\nSlots, keyways and grooves\nCutting slots and keyways with a narrow tool.\nDovetails and T slots\nCutting dovetail and T-shaped grooves with form tools.\nIrregular profiles\nForming curved or contoured surfaces using a formed tool or by hand feed.",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "SHAPER MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\n3. Typical Cutting Parameters (HSS Tool)\nWork material\nCutting speed (m/min)\nRemarks\nMild steel\n20 - 30\nUse cutting fluid for finishing\nCast iron\n15 - 25\nCut dry; remove scale with a first deep cut\nBrass / Bronze\n40 - 60\nUse a tool with reduced rake\nAluminium\n60 - 90\nUse cutting fluid; take light finishing cuts\nStage\nDepth of cut\nFeed (per stroke)\nRoughing\n2 - 5 mm\n0.5 - 1.0 mm\nFinishing\n0.1 - 0.5 mm\n0.1 - 0.3 mm\nFormulae: Stroke length = job length + about 25 mm clearance. Cutting speed V = (L x N x (1 + K)) /\n1000 m/min, where L = stroke length in mm, N = double strokes per minute and K = return time / cutting\ntime (about 0.67). Example: L = 400 mm, N = 30 gives about 20 m/min.\n4. Basic Operating Procedure\n1\nInspect the machine, guards and emergency stop; clean the table and the vice.\n2",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "turn time / cutting\ntime (about 0.67). Example: L = 400 mm, N = 30 gives about 20 m/min.\n4. Basic Operating Procedure\n1\nInspect the machine, guards and emergency stop; clean the table and the vice.\n2\nFit the job firmly in the vice (or clamp it in the T slots) and set the cross rail to a suitable height.\n3\nFit the tool with minimum overhang; set the clapper box so the tool can lift on the return stroke.\n4\nSet the stroke length and the ram position so the tool clears the job at both ends.\n5\nSelect the number of strokes per minute; turn the machine over by hand to check clearance.\n6\nAdjust the depth of cut with the tool slide before starting the machine.\n7\nStart the machine, take a trial cut and set the automatic cross feed.\n8\nStop the machine, measure the job, then take finishing cuts; clean the machine afterwards.\n5. Maintenance Schedule\nFrequency\nTask\nDaily (before use)\nCheck gearbox oil level; oil the ram ways, cross rail and table slides; clean chips;",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "then take finishing cuts; clean the machine afterwards.\n5. Maintenance Schedule\nFrequency\nTask\nDaily (before use)\nCheck gearbox oil level; oil the ram ways, cross rail and table slides; clean chips;\ntest the emergency stop and the stroke-adjusting lock.\nDaily (after use)\nRemove chips with a brush (never compressed air); wipe the table and vice; park the\nram back and lock it.\nWeekly\nGrease the screws and bearings of the cross rail and table; check the vice jaws;\ncheck belt and clutch condition.\nMonthly\nCheck and adjust gibs of the ram and slides; check backlash in the feed screws;\ninspect cables and switches.\nEvery 6 months\nChange gearbox oil (ISO VG 68); check the quick-return mechanism and bearings;\ncheck tool head swivel scale.",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "SHAPER MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 3\nFrequency\nTask\nYearly\nLevel the machine; check ram travel parallel to the table and table squareness;\nprofessional service.\n6. Recommended Lubrication\nPoint\nLubricant\nInterval\nGearbox and quick-return\nmechanism\nISO VG 68 gear oil\nCheck daily, change every 6\nmonths\nRam ways and table slides\nWay oil ISO VG 68\nDaily\nCross rail and feed screws\nLithium grease NLGI-2\nWeekly\nTool head slide\nMachine oil ISO VG 68\nDaily\n7. Common Problems and Remedies\nProblem\nLikely cause\nRemedy\nTool chatter\nLoose gibs, long tool overhang, heavy\ncut\nAdjust gibs; shorten the tool; reduce\ndepth\nPoor surface finish\nDull tool, feed too high\nResharpen the tool; reduce feed\nTool breaks\nExcess depth of cut, clapper box\nstuck\nReduce depth; free and oil the clapper\nbox\nJerky ram movement\nTight gibs, low oil, low voltage\nAdjust gibs; oil the ways; check supply\nSurface not flat or parallel",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "ess depth of cut, clapper box\nstuck\nReduce depth; free and oil the clapper\nbox\nJerky ram movement\nTight gibs, low oil, low voltage\nAdjust gibs; oil the ways; check supply\nSurface not flat or parallel\nDirt under the job or vice, loose job\nClean the vice and table; clamp firmly\nMotor trips\nHeavy cut, low voltage\nReduce depth of cut; check supply",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "SHAPER MACHINE  |  SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nSafety & Precautions\nEssential safety guidelines and precautions for shaper machine operation\nWARNING: The ram of a shaper moves forward and backward with great force. Never stand in line\nwith the ram, and never reach into its path while the machine is running.\n1. Personal Protective Equipment (PPE)\n•\nWhite safety goggles - always worn; chips are thrown forward and sideways.\n•\nClose-fitting clothing - sleeves rolled above the elbow or buttoned at the wrist.\n•\nSafety shoes with steel toe caps to protect against falling jobs.\n•\nHair tied back or covered with a cap.\n•\nNo rings, watches, bracelets, necklaces or ties while the machine is running.\n•\nGloves only for handling the machined job after the machine has stopped.\n2. Before Starting the Machine\n•\nCheck that the guards, emergency stop and ram lock are in place and working.\n•",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "is running.\n•\nGloves only for handling the machined job after the machine has stopped.\n2. Before Starting the Machine\n•\nCheck that the guards, emergency stop and ram lock are in place and working.\n•\nFit the job firmly in the vice or clamp it in the T slots; never hold the job by hand.\n•\nFit the tool securely with the least possible overhang.\n•\nSet the stroke length and ram position so the tool clears the job at both ends.\n•\nTurn the machine over by hand to check there is clearance for the ram, tool and job.\n•\nAdjust the depth of cut before starting the machine.\n•\nRemove any handle, crank or key from the machine before switching on.\n•\nKeep the floor clear, especially behind the ram where it extends beyond the column.\n3. During Operation\n•\nStand to the side of the ram, never in front of or behind its path.\n•\nNever place your hands or head near the tool or ram while it is moving.\n•\nDo not adjust the stroke length, the tool or the job while the machine is running.\n•",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "never in front of or behind its path.\n•\nNever place your hands or head near the tool or ram while it is moving.\n•\nDo not adjust the stroke length, the tool or the job while the machine is running.\n•\nDo not measure, clean or touch the job during machining.\n•\nNever remove chips by hand; stop the machine and use a hook or brush.\n•\nDo not lean on the table or the ram.\n•\nDo not leave the machine running unattended.\n4. After Operation\n•\nSwitch off the machine and wait until the ram stops completely.\n•\nRemove the job carefully; it may be hot with sharp edges (wear gloves now).\n•\nClean the machine and vice, dispose of chips properly and lubricate the slides.\n•\nSwitch off the main supply and report any fault to the supervisor.",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "SHAPER MACHINE  |  SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\n5. Hazards and Preventive Measures\nHazard\nPossible injury\nPrevention\nMoving ram and tool head\nCrushing, impact injury\nStay out of the ram path; stand to the side; keep\nthe area behind the ram clear\nFlying chips\nEye injury, cuts\nWhite goggles; chip guard; never clear chips by\nhand\nJob loosening in the vice\nImpact, tool breakage\nClamp the job firmly; check vice and T-slot bolts\nTool breakage\nCuts, flying fragments\nAdjust depth of cut before starting; correct tool\nsetting\nDrive belts and gears\nEntanglement,\namputation\nKeep guards in place; never run without guards\nHeavy work pieces\nBack injury, crushed foot\nUse a crane or hoist; wear safety shoes; lift as a\nteam\nElectric shock\nBurns, fatality\nCheck earthing; dry hands; keep cables intact\nSlips and falls\nFractures, bruises\nKeep the floor free of oil and chips\n6. Safety Signs and Their Meaning\nColour\nMeaning",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "m\nElectric shock\nBurns, fatality\nCheck earthing; dry hands; keep cables intact\nSlips and falls\nFractures, bruises\nKeep the floor free of oil and chips\n6. Safety Signs and Their Meaning\nColour\nMeaning\nExample\nRed\nProhibition / emergency stop\nDo not operate; emergency stop button\nYellow\nWarning / caution\nMoving ram; rotating parts\nBlue\nMandatory action\nWear goggles; wear safety shoes\nGreen\nSafe condition / first aid\nFirst-aid box; emergency exit\n7. Emergency Procedure\n1\nPress the emergency stop button immediately.\n2\nSwitch off the main power supply.\n3\nProvide first aid and call for help; do not move a seriously injured person unless there is danger.\n4\nInform the supervisor and report the incident in the accident register.\n5\nIn case of fire, use a CO2 or dry powder extinguisher; never use water on electrical or oil fires.\nGolden rule: If you are not sure how to do something safely, stop the machine and ask before you\nproceed.",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "SHAPER MACHINE  |  MACHINE SPECIFICATIONS\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nShaper Machine - technical specifications and important information\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Shaper Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 13/10/2012\n•\nDept DSR No.: 27 (DSR Pg. No. 002)\n•\nLab DSR No.: GCOE/WS/EM/026/SM-1/1 (DSR Pg. No. 023)\n2. Technical Specifications\n•\nModel: Yadav Trading\n•\nTool swivel angle: +/- 45°\n•\nCross travel: 750 mm\n•\nTool post travel: 80 mm\n•\nLength of stroke: 400 mm\n•\nUp down travel: 520 mm\n•\nWork table size: 620 x 350 mm\n•\nNumber of T slots: 3\n•\nWidth of T slot: 16 mm\n•\nMain motor: 7.5 HP\n•\nOverall dimensions: 2060 x 1100 x 1270 mm\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "x 350 mm\n•\nNumber of T slots: 3\n•\nWidth of T slot: 16 mm\n•\nMain motor: 7.5 HP\n•\nOverall dimensions: 2060 x 1100 x 1270 mm\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the vice.\n3\nAdjust depth of cut before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe shaper is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "shaper",
+    "machine_name": "Shaper Machine",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "RADIAL DRILLING MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nFunctions & Maintenance\nMachine functions, operation and recommended maintenance practices for the radial drilling\nmachine\nUnderstand machine functions, operation and recommended maintenance practices.\n1. Main Parts and Their Functions\nPart\nFunction\nBase\nHeavy cast-iron foundation that carries the column and the work table and absorbs\ndrilling forces.\nColumn (pillar)\nVertical cylindrical member (310 mm diameter) that supports the radial arm and\nallows it to swing.\nRadial arm\nHorizontal arm mounted on the column; it can be raised or lowered and swung\naround the column.\nDrill head (saddle)\nSlides along the radial arm and houses the spindle, speed gearbox and feed\nmechanism.\nSpindle\nRotates and feeds the drill; has an MT5 internal taper to hold taper-shank drills and\nsockets.\nWork table",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "Slides along the radial arm and houses the spindle, speed gearbox and feed\nmechanism.\nSpindle\nRotates and feeds the drill; has an MT5 internal taper to hold taper-shank drills and\nsockets.\nWork table\n500 x 600 mm table with T slots (16 mm) used to clamp the job or vice.\nBase T slots\nThree T slots (20 mm) in the base for clamping large and heavy work pieces\ndirectly.\nChuck speed motor\n5 HP motor that drives the spindle through the speed gearbox.\nFeed motor\n1.5 HP motor that supplies the feed / positioning drive.\nClamping levers\nLock the arm to the column and the drill head to the arm before drilling.\n2. Operations Performed\nOperation\nDescription\nDrilling\nProducing a round hole in the workpiece (up to 50 mm capacity).\nReaming\nFinishing a drilled hole to an accurate size and good surface finish.\nBoring\nEnlarging and finishing an existing hole with a single-point tool.\nCounter-boring\nEnlarging the top of a hole with a flat bottom for bolt heads.\nCountersinking",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "te size and good surface finish.\nBoring\nEnlarging and finishing an existing hole with a single-point tool.\nCounter-boring\nEnlarging the top of a hole with a flat bottom for bolt heads.\nCountersinking\nMaking a conical recess at the hole entry for countersunk screws.\nSpot-facing\nMachining a small flat seat around a hole.\nTapping\nCutting internal threads in a drilled hole.\n3. Radial Drilling Advantage",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "RADIAL DRILLING MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\n•\nThe drill head can be moved along the arm and the arm swung around the column, so holes at many\npositions are drilled without moving the heavy job.\n•\nSuitable for medium to large and heavy work pieces that cannot be repositioned easily.\n•\nThe arm height is adjustable to suit different job heights.\n4. Recommended Cutting Speeds (HSS Drill)\nMaterial\nCutting speed (m/min)\nRemarks\nMild steel\n20 - 30\nUse cutting fluid\nCast iron\n20 - 30\nRun dry; use dust extraction\nBrass / Bronze\n40 - 60\nUse a drill with reduced rake\nAluminium\n60 - 90\nUse cutting fluid; clear chips often\nStainless steel\n8 - 12\nLow speed, steady feed, plenty of coolant\nFormula: RPM = (Cutting speed x 1000) / (3.14 x Drill diameter in mm). Example: 25 m/min with a 20\nmm drill gives about 398 RPM.\n5. Basic Operating Procedure\n1",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "w speed, steady feed, plenty of coolant\nFormula: RPM = (Cutting speed x 1000) / (3.14 x Drill diameter in mm). Example: 25 m/min with a 20\nmm drill gives about 398 RPM.\n5. Basic Operating Procedure\n1\nInspect the machine, guards and emergency stop; make sure the area around the arm swing is\nclear.\n2\nRaise the arm to clear the job, then swing the arm and drill head over the marked hole position.\n3\nFit the job firmly in the vice or clamp it to the table / base T slots.\n4\nFit the drill (clean taper, fully seated in the MT5 spindle) and check it runs true.\n5\nLock the arm to the column and the drill head to the arm.\n6\nSelect speed and feed for the material and drill size; start the spindle.\n7\nFeed the drill steadily; withdraw it frequently on deep holes to clear chips (peck drilling).\n8\nStop the spindle, release the clamps, remove the job, clean chips and oil the slides.",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "RADIAL DRILLING MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 3\n6. Maintenance Schedule\nFrequency\nTask\nDaily (before use)\nCheck gearbox oil level; oil the arm ways and column; clean chips; check coolant\nlevel; test the emergency stop and clamping levers.\nDaily (after use)\nRemove chips with a brush (never compressed air); wipe the table and base; lower\nthe arm and lock it.\nWeekly\nGrease the elevating screw and bearings; check drill sockets and sleeves; clean the\ncoolant tank filter; check belt / coupling condition.\nMonthly\nCheck slide play on the arm and drill head; check the arm-lifting mechanism and limit\nswitches; inspect electrical cables and switches.\nEvery 6 months\nChange gearbox oil (ISO VG 68); clean or replace filters; check spindle runout and\ndrill alignment to the table.\nYearly\nLevel the machine; check arm and column alignment and squareness; inspect",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "onths\nChange gearbox oil (ISO VG 68); clean or replace filters; check spindle runout and\ndrill alignment to the table.\nYearly\nLevel the machine; check arm and column alignment and squareness; inspect\nbearings, brake and clutch; arrange professional service.\n7. Recommended Lubrication\nPoint\nLubricant\nInterval\nSpeed / feed gearbox\nISO VG 68 gear oil\nCheck daily, change every 6 months\nArm ways and column\nsurface\nWay oil ISO VG 68\nDaily\nElevating screw\nLithium grease NLGI-2\nWeekly\nBearings and bushes\nLithium grease NLGI-2\nWeekly\nCoolant\nSoluble oil emulsion (5 - 8%)\nReplace every 4 - 6 weeks\n8. Common Problems and Remedies\nProblem\nLikely cause\nRemedy\nHole oversize or off\nposition\nUnevenly ground drill, loose clamping\nRegrind drill; re-clamp job, arm and\nhead\nDrill breaks\nExcess feed, chips clogging, job\nmoving\nReduce feed; peck drill; clamp job\nrigidly\nTaper shank slips in\nspindle\nDirty or damaged taper\nClean the MT5 taper and socket;\nreplace if worn\nArm drifts or vibrates",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "feed, chips clogging, job\nmoving\nReduce feed; peck drill; clamp job\nrigidly\nTaper shank slips in\nspindle\nDirty or damaged taper\nClean the MT5 taper and socket;\nreplace if worn\nArm drifts or vibrates\nClamps not fully locked\nTighten arm and head clamps; check\nclamp wear\nSpindle overheats\nLow oil, excess speed\nTop up oil; reduce speed\nMotor trips\nHeavy cut, low voltage\nReduce feed; check supply",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "RADIAL DRILLING MACHINE  |  SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nSafety & Precautions\nEssential safety guidelines and precautions for radial drilling machine operation\nWARNING: A rotating drill can catch clothing, hair or gloves instantly, and the swinging radial arm can\ncrush or strike a person. Never operate the machine without training and authorisation.\n1. Personal Protective Equipment (PPE)\n•\nWhite safety goggles or face shield - always worn; chips can fly at high speed.\n•\nClose-fitting clothing - sleeves rolled above the elbow or buttoned at the wrist.\n•\nSafety shoes with steel toe caps to protect against falling jobs and tools.\n•\nHair tied back or covered with a cap.\n•\nNo gloves, rings, watches, bracelets, necklaces or ties while the spindle is rotating.\n•\nGloves only for handling the finished job after the machine has stopped.\n•\nEar protection when drilling for long periods.\n2.",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "ngs, watches, bracelets, necklaces or ties while the spindle is rotating.\n•\nGloves only for handling the finished job after the machine has stopped.\n•\nEar protection when drilling for long periods.\n2. Before Starting the Machine\n•\nCheck the guards, emergency stop and clamping levers are in place and working.\n•\nKeep the floor around the machine and the full arm-swing area clear of people, tools and obstacles.\n•\nFit the job firmly in the vice or clamp it to the table / base; never hold the job by hand.\n•\nFit the drill bit properly - clean taper fully seated in the spindle - and check it is not damaged.\n•\nRemove any drill-chuck key or drift before starting the machine.\n•\nLock the arm to the column and the drill head to the arm.\n•\nSelect speed and feed suitable for the material and drill size.\n•\nLower the arm so that it clears the job with only the minimum drill projection needed.\n3. During Operation\n•\nKeep hands, hair and clothing away from the rotating spindle and drill.\n•",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "nd drill size.\n•\nLower the arm so that it clears the job with only the minimum drill projection needed.\n3. During Operation\n•\nKeep hands, hair and clothing away from the rotating spindle and drill.\n•\nNever swing the arm or move the drill head while the drill is inside the work.\n•\nStay clear of the arm swing area and the pinch point between the arm and the column.\n•\nNever remove chips by hand; stop the machine and use a hook or brush.\n•\nReduce feed as the drill breaks through the bottom of the hole to prevent grabbing.\n•\nUse peck drilling on deep holes and use cutting fluid where required.\n•\nDo not stop the spindle by hand; let it stop by itself or use the brake.\n•\nDo not measure, adjust or clean the job while the spindle is rotating.\n•\nDo not leave the machine running unattended.\n4. After Operation\n•\nSwitch off the machine and wait until the spindle stops completely.",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "RADIAL DRILLING MACHINE  |  SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\n•\nRelease the clamps, remove the drill and the job carefully (the drill and job may be hot and sharp).\n•\nClean the machine with a brush, dispose of chips properly and lubricate the slides.\n•\nLower and lock the arm, switch off the main supply and report any fault to the supervisor.\n5. Hazards and Preventive Measures\nHazard\nPossible injury\nPrevention\nEntanglement in rotating drill\n/ spindle\nSevere cuts, crushing,\namputation\nNo loose clothing or gloves; tie hair; keep\nclear\nJob spinning with the drill\nCuts, fractures\nClamp job firmly in vice or to the table; never\nhold by hand\nFlying chips and coolant\nEye injury, burns\nSafety goggles, chip guard, splash screen\nSwinging radial arm\nCrushing, impact injury\nKeep arm-swing area clear; lock arm before\ndrilling\nFalling or heavy work pieces\nCrushed foot, back injury",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "burns\nSafety goggles, chip guard, splash screen\nSwinging radial arm\nCrushing, impact injury\nKeep arm-swing area clear; lock arm before\ndrilling\nFalling or heavy work pieces\nCrushed foot, back injury\nUse a crane or hoist; wear safety shoes; lift\nas a team\nBroken drill\nImpact, cuts\nCorrect feed and speed; peck drilling;\ninspect drills\nElectric shock\nBurns, fatality\nCheck earthing; dry hands; keep cables\nintact\nSlips and falls\nFractures, bruises\nKeep the floor free of oil, coolant and chips\n6. Safety Signs and Their Meaning\nColour\nMeaning\nExample\nRed\nProhibition / emergency stop\nDo not operate; emergency stop button\nYellow\nWarning / caution\nRotating parts; swinging arm\nBlue\nMandatory action\nWear safety goggles; wear safety shoes\nGreen\nSafe condition / first aid\nFirst-aid box; emergency exit\n7. Emergency Procedure\n1\nPress the emergency stop button immediately.\n2\nSwitch off the main power supply.\n3",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "y goggles; wear safety shoes\nGreen\nSafe condition / first aid\nFirst-aid box; emergency exit\n7. Emergency Procedure\n1\nPress the emergency stop button immediately.\n2\nSwitch off the main power supply.\n3\nProvide first aid and call for help; do not move a seriously injured person unless there is danger.\n4\nInform the supervisor and report the incident in the accident register.\n5\nIn case of fire, use a CO2 or dry powder extinguisher; never use water on electrical or oil fires.\nGolden rule: If you are not sure how to do something safely, stop the machine and ask before you\nproceed.",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "RADIAL DRILLING MACHINE  |  MACHINE SPECIFICATIONS\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nRadial Drilling Machine - technical specifications and important information\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Radial Drilling Machine\n•\nName of supplier: Sun Ice Cold Storage Pvt. Ltd., Mumbai\n•\nDate of purchase: 29/08/2012\n•\nDept DSR No.: 05 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/004/RDM-1/1 (DSR Pg. No. 005)\n2. Technical Specifications\n•\nModel: Heckert Machine Tools\n•\nDrilling capacity: 50 mm\n•\nPillar diameter: 310 mm\n•\nTaper in spindle: MT5\n•\nCross travel: 1320 mm\n•\nPillar travel: 1370 mm\n•\nT slots: 3\n•\nWidth of T slot: 20 mm\n•\nWork table size: 500 x 600 mm\n•\nWork table T slots: 3\n•\nWidth of work table T slots: 16 mm\n•\nChuck speed motor: 5 HP\n•",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "travel: 1320 mm\n•\nPillar travel: 1370 mm\n•\nT slots: 3\n•\nWidth of T slot: 20 mm\n•\nWork table size: 500 x 600 mm\n•\nWork table T slots: 3\n•\nWidth of work table T slots: 16 mm\n•\nChuck speed motor: 5 HP\n•\nFeed motor: 1.5 HP\n•\nFloor space: 2050 x 930 mm\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the vice.\n3\nEnsure proper fitting of the drill bit before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nTo drill the components of medium to large and heavy work pieces.",
+    "machine_type": "radial_drilling",
+    "machine_name": "Radial Drilling Machine",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "POWER HACK SAW MACHINE 14\" | FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.  Page 1\nFunctions & Maintenance\nMachine functions, operation and recommended maintenance practices for the power hack saw machine\n14\"\nUnderstand machine functions, operation and recommended maintenance practices.\n1. Main Parts and Their Functions\nPart\nFunction\nBase and stand\nHeavy fabricated / cast base carrying the vice, the chip tray and the saw frame pivot.\nSaw frame (hack saw arm)\nHeavy cast arm that holds the blade and moves back and forth to cut; hinged at the\nrear so it can lift.\nHack saw blade\n14\" HSS or bi-metal blade held between two pins; cuts only on the forward (cutting)\nstroke.\nBlade tension nut / holder\nPins and a tension nut that stretch the blade tight so that it cuts straight.\nCrank and connecting rod\nConverts the rotary motion of the pulley into the reciprocating motion of the frame.\nMotor, V-belt and pulley\nguard",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "maintenance",
+    "source": "Functions and Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "nut that stretch the blade tight so that it cuts straight.\nCrank and connecting rod\nConverts the rotary motion of the pulley into the reciprocating motion of the frame.\nMotor, V-belt and pulley\nguard\nMotor drives the crank through a V-belt; the guard cover must stay closed while\nrunning.\nVice\nScrew vice with jaws that holds the job firmly; can be moved and locked to the job size.\nHydraulic cylinder and lever\nLifts the frame on the return stroke and lowers it gently onto the work; the ball-handle\nlever controls it.\nHydraulic unit\nTank, pump and motor supplying oil to the cylinder; has its own emergency stop button.\nChip tray\nCollects chips and coolant so that they do not fall on the floor.\nPush button starter\nGreen START and red STOP buttons for the main motor.\n2. Cutting Stroke and Return Stroke\nStroke\nWhat happens\nRemarks\nCutting (forward) stroke\nThe blade moves across the job with full downward\npressure applied by the weight and the hydraulics\nTeeth cut the material; chips are",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "maintenance",
+    "source": "Functions and Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "eturn Stroke\nStroke\nWhat happens\nRemarks\nCutting (forward) stroke\nThe blade moves across the job with full downward\npressure applied by the weight and the hydraulics\nTeeth cut the material; chips are\nformed\nReturn (backward)\nstroke\nThe frame is lifted slightly by the hydraulic cylinder so\nthe blade does not rub on the job\nPrevents the teeth from blunting\n3. Operations Performed\nOperation\nDescription\nStraight cutting\nCutting round / square bars and flats to length.\nPipe and tube cutting\nCutting thin-walled sections using a fine-tooth blade.\nAngle and section cutting\nCutting angles, channels and small sections held in the vice.\nRepeat cutting\nCutting equal lengths using the length stop.\nSlotting (light)\nCutting a narrow slot in a bar for fitting work.",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "maintenance",
+    "source": "Functions and Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "POWER HACK SAW MACHINE 14\" | FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.  Page 2\n4. Typical Cutting Parameters (14\" Blade)\nMaterial\nBlade pitch (teeth per inch)\nStrokes per minute\nMild steel (solid)\n14\n60 - 90\nMedium carbon steel\n14 - 18\n50 - 70\nAlloy / tool steel\n18\n40 - 50\nAluminium, brass, copper\n10 - 14\n90\nThin sections, pipes, angles (below 6 mm\nwall)\n24 - 32\n60 - 90\nRule: at least 3 teeth should be in contact with the job at all times. Use a fine pitch for thin sections and a\ncoarse pitch for thick, soft materials. Use coolant on steels. Values are typical; check the machine's drive\nchart.\n5. Basic Operating Procedure\n1\nInspect the machine, belt guard, blade and stop buttons; keep the cables and the floor clear.\n2\nCheck the blade: teeth pointing forward (cutting direction), proper tension, no cracks or missing teeth.\n3\nMark the cut line on the job and fix it firmly in the vice, keeping the cut close to the vice jaw.",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "maintenance",
+    "source": "Functions and Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "the blade: teeth pointing forward (cutting direction), proper tension, no cracks or missing teeth.\n3\nMark the cut line on the job and fix it firmly in the vice, keeping the cut close to the vice jaw.\n4\nSet the length stop if repeat cuts are needed.\n5\nCheck the hydraulic oil level; make sure the lever is in the lift (blade up) position.\n6\nSwitch on the main supply, start the motor with the green button and let it reach full speed.\n7\nLower the frame slowly with the lever until the blade touches the job; do not drop it.\n8\nWatch the cut; use coolant for steel, and never lean over the running blade.\n9\nWhen the cut finishes, the machine lifts the blade; press the red STOP button and wait for the blade to stop.\n10\nRemove the job (hot and sharp, gloves now), brush the chips off the tray and switch off the supply.\n6. Maintenance Schedule\nFrequency\nTask\nDaily (before use)\nCheck blade condition and tension; check hydraulic oil level; oil the pivot and sliding parts;",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "maintenance",
+    "source": "Functions and Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "chips off the tray and switch off the supply.\n6. Maintenance Schedule\nFrequency\nTask\nDaily (before use)\nCheck blade condition and tension; check hydraulic oil level; oil the pivot and sliding parts;\nclean the vice; test the stop and emergency stop buttons; check the belt guard.\nDaily (after use)\nRemove chips with a brush (never compressed air); wipe the base and chip tray; lift and rest\nthe frame; apply light oil to the vice screw; switch off the supply.\nWeekly\nGrease the crank pin and the connecting rod bearings; check V-belt tension; clean the tray\nand the filter; check the vice jaws and the screw.\nMonthly\nCheck the hydraulic hoses and fittings for leaks; check the pulley and key alignment; check\ncables, plugs and starter.\nEvery 6 months\nChange hydraulic oil and clean the tank filter; check the motor, bearings and belt for wear;\ncheck the pivot bush play.\nYearly\nCheck the frame for squareness to the vice; check the cylinder seals; check the earthing;\nprofessional service.",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "maintenance",
+    "source": "Functions and Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "POWER HACK SAW MACHINE 14\" | FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.  Page 3\n7. Recommended Lubrication\nPoint\nLubricant\nInterval\nHydraulic unit\nHydraulic oil ISO VG 32 or 46 (or as per OEM)\nCheck daily, change every 6\nmonths\nFrame pivot and slide\nMachine oil ISO VG 68\nDaily\nCrank pin and connecting rod\nbearings\nLithium grease NLGI-2\nWeekly\nVice screw\nGrease or heavy oil\nWeekly\nMotor bearings\nAs per motor nameplate\nAs per OEM\nCoolant (if used)\nSoluble oil emulsion (5 - 8%)\nReplace every 4 - 6 weeks\n8. Common Problems and Remedies\nProblem\nLikely cause\nRemedy\nBlade breaks\nToo much pressure, blade loose, job\nloose, wrong pitch\nReduce pressure; tension the blade; clamp\nthe job tightly; use the correct pitch\nCut runs crooked\nBlade loose or worn, vice jaw worn, too\nmuch feed\nTension or replace the blade; check the jaws;\nreduce feed\nTeeth strip or blunt early\nBlade fitted backwards, too fast, no\ncoolant",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "maintenance",
+    "source": "Functions and Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "ch\nCut runs crooked\nBlade loose or worn, vice jaw worn, too\nmuch feed\nTension or replace the blade; check the jaws;\nreduce feed\nTeeth strip or blunt early\nBlade fitted backwards, too fast, no\ncoolant\nFit the teeth forward; reduce speed; use\ncoolant\nBlade does not lift on the\nreturn stroke\nLow oil, leak, lever set wrongly\nTop up oil; check the hoses; reset the lever\nFrame drops suddenly\nHydraulic leak or worn seals\nStop and report; replace the seals\nExcess vibration or noise\nLoose blade, worn crank bearings, loose\nbolts\nTighten; grease or replace the bearings\nBelt slips\nLoose or worn V-belt\nAdjust the tension or replace the belt\nMotor trips or does not\nstart\nOverload, low voltage, loose wire\nReduce feed; check supply and starter",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "maintenance",
+    "source": "Functions and Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "POWER HACK SAW MACHINE 14\" | SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.  Page 1\nSafety & Precautions\nEssential safety guidelines and precautions for power hack saw machine operation\nWARNING: A moving blade and frame can cut, crush or trap hands, and a loose job can be thrown out of the\nvice. Never operate the machine without training and authorisation.\n1. Personal Protective Equipment (PPE)\n• White safety goggles - always worn; chips and broken blade pieces can fly at high speed.\n• Close-fitting clothing - sleeves rolled above the elbow or buttoned at the wrist.\n• Safety shoes with steel toe caps to protect against falling jobs and cut-off pieces.\n• Hair tied back or covered with a cap.\n• No rings, watches, bracelets, necklaces or ties near the moving frame and belt.\n• Gloves only for handling the cut job after the machine has stopped.\n2. Before Starting the Machine",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "safety",
+    "source": "Safety and Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "ered with a cap.\n• No rings, watches, bracelets, necklaces or ties near the moving frame and belt.\n• Gloves only for handling the cut job after the machine has stopped.\n2. Before Starting the Machine\n• Check that the belt guard is closed and the stop and emergency stop buttons work.\n• Check the blade: teeth pointing forward, correctly tensioned, with no cracks or missing teeth.\n• Fit the job firmly in the vice; the cut line should be close to the jaw. Support long bars at the free end.\n• Make sure that the frame is in the raised position and that the lever is in the lift position.\n• Check the hydraulic hoses and the oil level for leaks.\n• Keep the power cables and hoses off the floor and clear of the moving parts.\n• Remove any tool, rag or spanner from the table and vice area.\n• Keep the floor around the machine clean and dry.\n3. During Operation\n• Keep hands, hair and clothing away from the blade, frame, crank and belt.",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "safety",
+    "source": "Safety and Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "y tool, rag or spanner from the table and vice area.\n• Keep the floor around the machine clean and dry.\n3. During Operation\n• Keep hands, hair and clothing away from the blade, frame, crank and belt.\n• Never place your hand near the blade while the motor is running.\n• Lower the frame slowly with the lever; do not let the blade drop on the job.\n• Do not apply extra pressure by hand; let the machine cut at its own rate.\n• Never remove chips by hand; stop the machine and use a brush or hook.\n• Do not measure, adjust or reposition the job while the blade is moving.\n• Stand to the side, not in line with the blade, in case of blade breakage.\n• Use coolant where required and keep it from spilling on the floor.\n• Do not leave the machine running unattended.\n4. After Operation\n• Press the STOP button and wait until the frame and blade stop completely.\n• Remove the cut piece carefully; it is hot and has sharp burrs (wear gloves now).",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "safety",
+    "source": "Safety and Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "e running unattended.\n4. After Operation\n• Press the STOP button and wait until the frame and blade stop completely.\n• Remove the cut piece carefully; it is hot and has sharp burrs (wear gloves now).\n• Clean the machine, vice and tray with a brush and dispose of chips properly.\n• Rest the frame in the raised position, lubricate the sliding parts and switch off the main supply.\n• Report any fault or damage to the supervisor.",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "safety",
+    "source": "Safety and Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "POWER HACK SAW MACHINE 14\" | SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.  Page 2\n5. Hazards and Preventive Measures\nHazard\nPossible injury\nPrevention\nContact with the moving\nblade\nDeep cuts, amputation\nKeep hands clear; never touch the blade while running\nEntanglement in the belt and\npulley\nCuts, crushing\nKeep the guard closed; no loose clothing; tie hair\nTrapped hands in the frame,\ncrank or vice\nCrushing injuries\nKeep hands away from pinch points; use stop\nJob loosening in the vice\nCuts, fractures\nClamp firmly; support long jobs\nBlade breakage\nFlying pieces, eye injury\nCorrect tension and pressure; goggles; stand to the side\nFrame falling suddenly\nCrushing\nCheck the hydraulics; use the lever slowly; rest the frame\nraised\nHydraulic oil leak\nSlips, fire, skin contact\nCheck hoses and oil; clean spills immediately\nTrailing cables on the floor\nTripping, electric shock\nKeep cables tidy and off the floor; check insulation and",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "safety",
+    "source": "Safety and Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "draulic oil leak\nSlips, fire, skin contact\nCheck hoses and oil; clean spills immediately\nTrailing cables on the floor\nTripping, electric shock\nKeep cables tidy and off the floor; check insulation and\nearthing\nHot, sharp cut pieces\nBurns, cuts\nWait to cool; wear gloves when handling\nSlips and falls\nFractures, bruises\nKeep the floor free of oil, coolant and chips\n6. Safety Signs and Their Meaning\nColour\nMeaning\nExample\nRed\nProhibition / emergency stop\nDo not operate; stop button\nYellow\nWarning / caution\nMoving frame; pinch points\nBlue\nMandatory action\nWear goggles; wear safety shoes\nGreen\nSafe condition / first aid\nFirst-aid box; \"Be careful\" notices\n7. Emergency Procedure\n1\nPress the red stop button or the emergency stop immediately.\n2\nSwitch off the main power supply.\n3\nProvide first aid and call for help; do not move a seriously injured person unless there is danger.\n4\nInform the supervisor and report the incident in the accident register.\n5",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "safety",
+    "source": "Safety and Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "he main power supply.\n3\nProvide first aid and call for help; do not move a seriously injured person unless there is danger.\n4\nInform the supervisor and report the incident in the accident register.\n5\nIn case of fire, use a CO2 or dry powder extinguisher; never use water on electrical or oil fires.\nGolden rule: If you are not sure how to do something safely, stop the machine and ask before you proceed.",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "safety",
+    "source": "Safety and Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "POWER HACK SAW MACHINE 14\" | MACHINE SPECIFICATIONS\nGeneralized specification sheet (no nameplate card available) - verify values on the machine.  Page 1\nMachine Specifications\nPower Hack Saw Machine 14\" - generalized specifications and important information\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\nNote: A detailed nameplate card was not available for this machine. The specifications below are generalized,\ntypical values for a 14\" reciprocating power hack saw. Please verify them against the machine before official\nuse.\n1. Equipment Details\n• Name of equipment: Power Hack Saw Machine 14\" (wall sign: \"POWER HACK SAW MACHINE 14\"\")\n• Type: Horizontal reciprocating power hack saw with hydraulic lift / down-feed of the saw frame\n• Markings seen on the machine: Orange HSS / bi-metal hack saw blade with a \"...STEEL\" marking; green and red",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "specifications",
+    "source": "Machine Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "Horizontal reciprocating power hack saw with hydraulic lift / down-feed of the saw frame\n• Markings seen on the machine: Orange HSS / bi-metal hack saw blade with a \"...STEEL\" marking; green and red\npush buttons on the motor starter box; red emergency stop button on the hydraulic unit\n• Location: Mechanical Engineering Workshop, GCOE Nashik\n2. Technical Specifications (Typical)\n• Blade size: 14 inch (approx. 350 mm) centre-to-centre of pin holes; width approx. 25 mm, thickness approx. 1.25\nmm\n• Cutting capacity: approx. 100 mm round / square bar (approx. 100 x 100 mm), mild steel\n• Stroke length: approx. 150 mm, adjustable on the crank\n• Cutting strokes per minute: approx. 50 - 90 (belt and pulley step drive)\n• Drive: Electric motor driving a crank and connecting rod through a V-belt and pulley (guarded)\n• Main motor: approx. 0.5 - 1 HP (0.37 - 0.75 kW), 3-phase, 415 V, 50 Hz, with push-button starter",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "specifications",
+    "source": "Machine Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "ve)\n• Drive: Electric motor driving a crank and connecting rod through a V-belt and pulley (guarded)\n• Main motor: approx. 0.5 - 1 HP (0.37 - 0.75 kW), 3-phase, 415 V, 50 Hz, with push-button starter\n• Feed / lift: Hydraulic cylinder with a ball-handle control lever; the frame lifts on the return stroke (pressure on the\ncutting stroke only)\n• Hydraulic unit: Separate tank with small motor and pump, red emergency stop button, and a green hose\nconnection to the machine\n• Work vice: Screw-operated vice with a hardened jaw; wooden / adjustable end stop for repeat length\n• Chip tray: Fabricated tray under the frame to collect swarf and coolant\n• Stand: Rigid sheet-steel base with cut-outs, standing on the workshop floor\n• Controls: Green START, red STOP push button, hydraulic lever, emergency stop, wall isolator / socket\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the vice, with the cut line close to the vice jaw.\n3",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "specifications",
+    "source": "Machine Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "y stop, wall isolator / socket\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the vice, with the cut line close to the vice jaw.\n3\nEnsure the blade is fitted with the teeth pointing in the cutting direction and the tension is correct.\n4\nUse white goggles for eye protection.\n5\nUse gloves only for handling the cut job after the machine has stopped.\n4. Use of the Equipment\n• To cut round bars, square bars, flats, angles and pipes to required length, in small to medium workpieces. Used in\nthe workshop for preparing raw material before turning, milling, filing and fitting.",
+    "machine_type": "power_saw_14",
+    "machine_name": "Power Saw 14",
+    "document_type": "specifications",
+    "source": "Machine Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  FUNCTIONS &AMP; MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nFunctions & Maintenance\nMachine functions, operation and recommended maintenance practices for the lathe machine\nUnderstand machine functions, operation and recommended maintenance practices.\n1. Main Parts and Their Functions\nPart\nFunction\nHeadstock\nHouses the spindle and gear train; transmits power and provides different spindle\nspeeds.\nBed\nRigid base with precision ways that support and guide the carriage and tailstock.\nCarriage\nMoves along the bed carrying the cross slide, compound slide and tool post.\nCross slide\nMoves the tool perpendicular to the work axis for facing and depth of cut.\nCompound rest\nSwivels to set angles; used for taper turning and chamfering.\nTool post\nHolds and positions the cutting tool securely.\nTailstock\nSupports long workpieces; holds drills, reamers and live/dead centres.\nLeadscrew",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance_Lathe.pdf",
+    "page": 1
+  },
+  {
+    "text": "set angles; used for taper turning and chamfering.\nTool post\nHolds and positions the cutting tool securely.\nTailstock\nSupports long workpieces; holds drills, reamers and live/dead centres.\nLeadscrew\nDrives the carriage at a precise rate for thread cutting.\nFeed rod\nProvides power feed to the carriage and cross slide for turning and facing.\nApron\nContains the gears and clutches that control carriage and cross-slide movement.\n2. Operations Performed\nOperation\nDescription\nTurning\nReduces the diameter of the workpiece along its length.\nFacing\nProduces a flat surface at the end of the workpiece.\nDrilling\nMakes a hole along the axis using a drill held in the tailstock.\nBoring\nEnlarges and finishes an existing hole with a single-point tool.\nThreading\nCuts internal or external threads using the leadscrew.\nKnurling\nPresses a diamond or straight pattern on the surface for grip.\nTaper turning\nProduces a conical shape by compound slide or tailstock set-over.\nParting-off",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance_Lathe.pdf",
+    "page": 1
+  },
+  {
+    "text": "ternal threads using the leadscrew.\nKnurling\nPresses a diamond or straight pattern on the surface for grip.\nTaper turning\nProduces a conical shape by compound slide or tailstock set-over.\nParting-off\nCuts the finished part off from the bar stock.\n3. Recommended Cutting Speeds (HSS Tool, Dry)\nMaterial\nCutting speed (m/min)\nRemarks\nMild steel\n25 - 35\nUse coolant for finishing",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance_Lathe.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  FUNCTIONS &AMP; MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\nMaterial\nCutting speed (m/min)\nRemarks\nCast iron\n20 - 30\nRun dry; dust extraction advised\nBrass / Bronze\n50 - 80\nUse positive-rake tool\nAluminium\n70 - 150\nUse coolant; avoid built-up edge\nStainless steel\n15 - 25\nRigid setup, sharp tool\nFormula: RPM = (Cutting speed x 1000) / (π x Diameter in mm). Example: 30 m/min on a 50 mm bar\ngives about 191 RPM.\n4. Basic Operating Procedure\n1\nInspect the machine, guards and emergency stop; make sure the area is clean.\n2\nMount and tighten the workpiece in the chuck; remove the chuck key.\n3\nFit and set the tool at centre height with minimum overhang.\n4\nSelect spindle speed and feed according to material and diameter.\n5\nStart the spindle, bring the tool close and take a light trial cut.\n6\nMeasure, adjust depth of cut and complete roughing then finishing passes.\n7",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance_Lathe.pdf",
+    "page": 2
+  },
+  {
+    "text": "speed and feed according to material and diameter.\n5\nStart the spindle, bring the tool close and take a light trial cut.\n6\nMeasure, adjust depth of cut and complete roughing then finishing passes.\n7\nStop the machine, remove the part, clean chips and lubricate the slides.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance_Lathe.pdf",
+    "page": 2
+  },
+  {
+    "text": "LATHE MACHINE  |  FUNCTIONS &AMP; MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 3\n5. Maintenance Schedule\nFrequency\nTask\nDaily (before use)\nCheck oil level in headstock and apron; oil slideways and leadscrew; clean chips;\ncheck coolant level; test emergency stop.\nDaily (after use)\nRemove chips with a brush (never compressed air); wipe the bed; leave carriage\nnear the tailstock end.\nWeekly\nGrease tailstock and change-gear bearings; check chuck jaws; clean coolant tank\nfilter; check belt tension.\nMonthly\nInspect gibs and adjust slide play; check backlash on cross slide and leadscrew;\ninspect electrical cables and switches.\nEvery 6 months\nReplace headstock and gearbox oil (ISO VG 68); clean or replace filters; check\nspindle runout and alignment.\nYearly\nLevel the machine; perform geometric accuracy test; inspect bearings, clutch and\nbrake; professional service.\n6. Recommended Lubrication\nPoint\nLubricant\nInterval\nHeadstock / gearbox",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance_Lathe.pdf",
+    "page": 3
+  },
+  {
+    "text": "alignment.\nYearly\nLevel the machine; perform geometric accuracy test; inspect bearings, clutch and\nbrake; professional service.\n6. Recommended Lubrication\nPoint\nLubricant\nInterval\nHeadstock / gearbox\nISO VG 68 gear oil\nCheck daily, change every 6 months\nSlideways and leadscrew\nWay oil ISO VG 68\nDaily\nApron\nISO VG 68 oil\nCheck daily, change every 6 months\nTailstock and bearings\nLithium grease NLGI-2\nWeekly\nCoolant\nSoluble oil emulsion (5 - 8%)\nReplace every 4 - 6 weeks\n7. Common Problems and Remedies\nProblem\nLikely cause\nRemedy\nChatter marks\nLoose gibs, tool overhang, high speed\nAdjust gibs, shorten tool, reduce\nspeed\nTaper in turned part\nMisaligned tailstock or worn bed\nRealign tailstock; check bed wear\nPoor surface finish\nBlunt tool, wrong feed\nResharpen tool; reduce feed\nOverheating of spindle\nLow oil, over-tight bearings\nTop up oil; check bearing preload\nExcess backlash\nWorn leadscrew nut\nAdjust or replace the nut\nMotor trips\nHeavy cut, low voltage\nReduce depth of cut; check supply",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance_Lathe.pdf",
+    "page": 3
+  },
+  {
+    "text": "LATHE MACHINE  |  SAFETY &AMP; PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nSafety & Precautions\nEssential safety guidelines and precautions for lathe machine operation\nEssential safety guidelines and precautions for lathe machine operation.\nWARNING: A rotating workpiece can catch clothing, hair or gloves in a fraction of a second. Never\noperate a lathe without proper training and authorisation.\n1. Personal Protective Equipment (PPE)\n•\nSafety glasses or face shield - always worn; chips can fly at high speed.\n•\nClose-fitting clothing - sleeves rolled above the elbow or buttoned at the wrist.\n•\nSafety shoes with steel toe caps to protect against falling workpieces.\n•\nHair tied back or covered with a cap.\n•\nNo gloves, rings, watches, bracelets, necklaces or ties while the machine is running.\n•\nEar protection when machining for long periods or at high speeds.\n2. Before Starting the Machine\n•",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions_Lathe.pdf",
+    "page": 1
+  },
+  {
+    "text": "ith a cap.\n•\nNo gloves, rings, watches, bracelets, necklaces or ties while the machine is running.\n•\nEar protection when machining for long periods or at high speeds.\n2. Before Starting the Machine\n•\nCheck that all guards, chuck guard and emergency stop are in place and working.\n•\nEnsure the floor around the machine is clean, dry and free of oil and chips.\n•\nMake sure the workpiece is firmly clamped and that the chuck key is removed.\n•\nSet the tool at centre height and tighten the tool post securely.\n•\nCheck that the speed and feed selected are suitable for the material.\n•\nRotate the chuck by hand once to confirm there is clearance.\n3. During Operation\n•\nKeep your hands and body away from rotating parts at all times.\n•\nNever measure, clean or adjust the workpiece while the spindle is rotating.\n•\nDo not use a file or emery cloth on work unless it is held safely and with correct posture.\n•\nNever remove chips by hand; use a hook or a brush after the machine has stopped.\n•",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions_Lathe.pdf",
+    "page": 1
+  },
+  {
+    "text": "spindle is rotating.\n•\nDo not use a file or emery cloth on work unless it is held safely and with correct posture.\n•\nNever remove chips by hand; use a hook or a brush after the machine has stopped.\n•\nDo not change gears or speed until the spindle has come to a complete stop.\n•\nSupport long, slender workpieces with a steady rest or tailstock centre.\n•\nDo not apply the brake or reverse the spindle while it is still rotating at high speed.\n•\nStay alert, and do not talk to others or leave the machine running unattended.\n4. After Operation\n•\nSwitch off the machine and wait until it stops completely.\n•\nClean the machine with a brush and dispose of chips in the proper bin.\n•\nLubricate the slides, return the carriage to the safe position and switch off the main supply.\n•\nReport any damage, abnormal sound or fault to the supervisor.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions_Lathe.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  SAFETY &AMP; PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\n5. Hazards and Preventive Measures\nHazard\nPossible injury\nPrevention\nEntanglement in rotating\nparts\nSevere cuts, crushing,\namputation\nNo loose clothing or gloves; use guards\nFlying chips and coolant\nEye injury, burns\nSafety glasses, chip guard, coolant splash\nscreen\nWorkpiece ejection from\nchuck\nImpact injury\nTighten properly; remove chuck key; correct\nspeed\nSharp swarf (chips)\nCuts to hands\nUse hook or brush; never touch by hand\nElectric shock\nBurns, fatality\nCheck earthing; no wet hands; keep cables\nintact\nNoise\nHearing loss\nWear ear protection\nSlips and falls\nFractures, bruises\nKeep floor free of oil and chips\nHeavy workpiece handling\nBack injury, crushed foot\nUse hoist or crane; lift with a team\n6. Safety Signs and Their Meaning\nColour\nMeaning\nExample\nRed\nProhibition / emergency stop\nDo not operate; emergency stop button\nYellow\nWarning / caution",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions_Lathe.pdf",
+    "page": 2
+  },
+  {
+    "text": "shed foot\nUse hoist or crane; lift with a team\n6. Safety Signs and Their Meaning\nColour\nMeaning\nExample\nRed\nProhibition / emergency stop\nDo not operate; emergency stop button\nYellow\nWarning / caution\nRotating parts; hot surface\nBlue\nMandatory action\nWear safety glasses; wear ear protection\nGreen\nSafe condition / first aid\nFirst-aid box; emergency exit\n7. Emergency Procedure\n1\nPress the emergency stop button immediately.\n2\nSwitch off the main power supply.\n3\nProvide first aid and call for help; do not move a seriously injured person unless there is danger.\n4\nInform the supervisor and report the incident in the accident register.\n5\nIn case of fire, use a CO2 or dry powder extinguisher; never use water on electrical or oil fires.\nGolden rule: If you are not sure how to do something safely, stop the machine and ask before you\nproceed.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions_Lathe.pdf",
+    "page": 2
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 1\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 1 (Storebrow Machine Tools, Sweden)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 13/10/2012\n•\nDept DSR No.: 22 (DSR Pg. No. 002)\n•\nLab DSR No.: GCOE/WS/EM/021/LM-11/13 (DSR Pg. No. 18)\n2. Technical Specifications\n•\nMake: Storebrow Machine Tools, Sweden\n•\nType of bed: V type Gap bed\n•\nCenter height: 190 mm\n•\nSwing over bed: 380 mm\n•\nDistance between centres: 1470 mm\n•\nWidth of bed: 280 mm\n•\nLength of bed: 1900 mm\n•\nTailstock sleeve: MT4\n•\nNumber of spindle speeds: 12\n•\nSpindle bore: 48 mm\n•\nSpindle speed range: 30-1300 RPM\n•\nMain motor: 4 HP\n•",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_1.pdf",
+    "page": 1
+  },
+  {
+    "text": "n centres: 1470 mm\n•\nWidth of bed: 280 mm\n•\nLength of bed: 1900 mm\n•\nTailstock sleeve: MT4\n•\nNumber of spindle speeds: 12\n•\nSpindle bore: 48 mm\n•\nSpindle speed range: 30-1300 RPM\n•\nMain motor: 4 HP\n•\nFloor space: 2440 x 540 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_1.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 10\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 10 (Torshalla machine tools)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 13/10/2012\n•\nDept DSR No.: 24 (DSR Pg. No. 002)\n•\nLab DSR No.: GCOE/WS/EM/023/LM-13/13 (DSR Pg. No. 020)\n2. Technical Specifications\n•\nMake: Torshalla machine tools\n•\nType of bed: Gap bed\n•\nCenter height: 150 mm\n•\nSwing over bed: 300 mm\n•\nDistance between centres: 900 mm\n•\nWidth of bed: 270 mm\n•\nLength of bed: 1570 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 8\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 40-1200 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2000 x 550 (Sq. mm)\n3.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_10.pdf",
+    "page": 1
+  },
+  {
+    "text": "270 mm\n•\nLength of bed: 1570 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 8\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 40-1200 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2000 x 550 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_10.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 11\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 11 (Dainichi Machine Works, Japan)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 05/10/2012\n•\nDept DSR No.: 10 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/009/LM-3/3 (DSR Pg. No. 010)\n2. Technical Specifications\n•\nMake: Dainichi Machine Works, Japan\n•\nType of bed: Gap bed\n•\nCenter height: 190 mm\n•\nSwing over bed: 380 mm\n•\nDistance between centres: 1000 mm\n•\nWidth of bed: 330 mm\n•\nLength of bed: 1350 mm\n•\nTailstock sleeve: MT4\n•\nNumber of spindle speeds: 8\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 30-1600 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2120 x 560 (Sq. mm)\n3.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_11.pdf",
+    "page": 1
+  },
+  {
+    "text": "330 mm\n•\nLength of bed: 1350 mm\n•\nTailstock sleeve: MT4\n•\nNumber of spindle speeds: 8\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 30-1600 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2120 x 560 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_11.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 12\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 12 (Daiwa machine works, Japan)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 13/10/2012\n•\nDept DSR No.: 21 (DSR Pg. No. 002)\n•\nLab DSR No.: GCOE/WS/EM/020/LM-10/13 (DSR Pg. No. 017)\n2. Technical Specifications\n•\nMake: Daiwa machine works, Japan\n•\nType of bed: Gap bed\n•\nCenter height: 190 mm\n•\nSwing over bed: 380 mm\n•\nDistance between centres: 900 mm\n•\nWidth of bed: 300 mm\n•\nLength of bed: 1600 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 12\n•\nSpindle bore: 50 mm\n•\nSpindle speed range: 95-1840 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2120 x 480 (Sq. mm)\n3.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_12.pdf",
+    "page": 1
+  },
+  {
+    "text": "300 mm\n•\nLength of bed: 1600 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 12\n•\nSpindle bore: 50 mm\n•\nSpindle speed range: 95-1840 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2120 x 480 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_12.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 2\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 2 (Peasant & Mullar)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 05/10/2012\n•\nDept DSR No.: 12 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/011/LM-5/9 (DSR Pg. No. 012)\n2. Technical Specifications\n•\nMake: Peasant & Mullar\n•\nType of bed: Gap bed\n•\nCenter height: 200 mm\n•\nSwing over bed: 400 mm\n•\nDistance between centres: 1500 mm\n•\nWidth of bed: 260 mm\n•\nLength of bed: 1930 mm\n•\nTailstock sleeve: MT4\n•\nNumber of spindle speeds: 8\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 30-1600 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2500 x 550 (Sq. mm)\n3. Operating Instructions\n1",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_2.pdf",
+    "page": 1
+  },
+  {
+    "text": "930 mm\n•\nTailstock sleeve: MT4\n•\nNumber of spindle speeds: 8\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 30-1600 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2500 x 550 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_2.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 3\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 3 (Jkok Machine Tool, Spain)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 05/10/2012\n•\nDept DSR No.: 16 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/015/LM-9/9 (DSR Pg. No. 016)\n2. Technical Specifications\n•\nMake: Jkok Machine Tool, Spain\n•\nType of bed: V type Gap bed\n•\nCenter height: 180 mm\n•\nSwing over bed: 360 mm\n•\nDistance between centres: 1140 mm\n•\nWidth of bed: 260 mm\n•\nLength of bed: 1860 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 14\n•\nSpindle bore: 32 mm\n•\nSpindle speed range: 1720 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2600 x 540 (Sq. mm)\n3.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_3.pdf",
+    "page": 1
+  },
+  {
+    "text": "d: 260 mm\n•\nLength of bed: 1860 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 14\n•\nSpindle bore: 32 mm\n•\nSpindle speed range: 1720 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2600 x 540 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_3.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 4\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 4 (Storebro Machine Tools, Sweden)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 05/10/2012\n•\nDept DSR No.: 15 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/014/LM-8/9 (DSR Pg. No. 015)\n2. Technical Specifications\n•\nMake: Storebro Machine Tools, Sweden\n•\nType of bed: Gap bed\n•\nCenter height: 220 mm\n•\nSwing over bed: 440 mm\n•\nDistance between centres: 1000 mm\n•\nWidth of bed: 350 mm\n•\nLength of bed: 1640 mm\n•\nTailstock sleeve: MT5\n•\nNumber of spindle speeds: 14\n•\nSpindle bore: 60 mm\n•\nSpindle speed range: 16-1400 RPM\n•\nMain motor: 4 HP\n•\nFloor space: 2460 x 810 (Sq. mm)",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_4.pdf",
+    "page": 1
+  },
+  {
+    "text": ": 350 mm\n•\nLength of bed: 1640 mm\n•\nTailstock sleeve: MT5\n•\nNumber of spindle speeds: 14\n•\nSpindle bore: 60 mm\n•\nSpindle speed range: 16-1400 RPM\n•\nMain motor: 4 HP\n•\nFloor space: 2460 x 810 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_4.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 5\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 5 (Storebrow Machine Tools, Sweden)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 05/10/2012\n•\nDept DSR No.: 08 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/007/LM-1/3 (DSR Pg. No. 008)\n2. Technical Specifications\n•\nMake: Storebrow Machine Tools, Sweden\n•\nType of bed: V type Gap bed\n•\nCenter height: 190 mm\n•\nSwing over bed: 380 mm\n•\nDistance between centres: 1470 mm\n•\nWidth of bed: 280 mm\n•\nLength of bed: 1900 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 12\n•\nSpindle bore: 48 mm\n•\nSpindle speed range: 30-1300 RPM\n•\nMain motor: 4 HP\n•",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_5.pdf",
+    "page": 1
+  },
+  {
+    "text": "n centres: 1470 mm\n•\nWidth of bed: 280 mm\n•\nLength of bed: 1900 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 12\n•\nSpindle bore: 48 mm\n•\nSpindle speed range: 30-1300 RPM\n•\nMain motor: 4 HP\n•\nFloor space: 2440 x 540 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_5.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 6\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 6 (Storebro Machine Tools, Sweden)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 05/10/2012\n•\nDept DSR No.: 11 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/010/LM-4/9 (DSR Pg. No. 011)\n2. Technical Specifications\n•\nMake: Storebro Machine Tools, Sweden\n•\nType of bed: Gap Bed\n•\nCenter height: 190 mm\n•\nSwing over bed: 380 mm\n•\nDistance between centres: 1900 mm\n•\nWidth of bed: 280 mm\n•\nLength of bed: 2360 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 8\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 30-1600 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2900 x 580 (Sq. mm)\n3.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_6.pdf",
+    "page": 1
+  },
+  {
+    "text": "280 mm\n•\nLength of bed: 2360 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 8\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 30-1600 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2900 x 580 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_6.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 7\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 7 (Modig Version, Sweden)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 05/10/2012\n•\nDept DSR No.: 14 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/013/LM-7/9 (DSR Pg. No. 14)\n2. Technical Specifications\n•\nMake: Modig Version, Sweden\n•\nType of bed: V type Gap bed\n•\nCenter height: 200 mm\n•\nSwing over bed: 400 mm\n•\nDistance between centres: 1900 mm\n•\nWidth of bed: 280 mm\n•\nLength of bed: 2360 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 8\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 1720 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2900 x 580 (Sq. mm)\n3.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_7.pdf",
+    "page": 1
+  },
+  {
+    "text": "ed: 280 mm\n•\nLength of bed: 2360 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 8\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 1720 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 2900 x 580 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_7.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 8\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 8 (Gronewegan Machine Tools)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 05/10/2012\n•\nDept DSR No.: 13 (DSR Pg. No. 001)\n•\nLab DSR No.: GCOE/WS/EM/012/LM-6/9 (DSR Pg. No. 013)\n2. Technical Specifications\n•\nMake: Gronewegan Machine Tools\n•\nType of bed: Gap bed\n•\nCenter height: 130 mm\n•\nSwing over bed: 260 mm\n•\nDistance between centres: 500 mm\n•\nWidth of bed: 200 mm\n•\nLength of bed: 900 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 6\n•\nSpindle bore: 30 mm\n•\nSpindle speed range: 75-1325 RPM\n•\nMain motor: 2 HP\n•\nFloor space: 1400 x 520 (Sq. mm)\n3.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_8.pdf",
+    "page": 1
+  },
+  {
+    "text": ": 200 mm\n•\nLength of bed: 900 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 6\n•\nSpindle bore: 30 mm\n•\nSpindle speed range: 75-1325 RPM\n•\nMain motor: 2 HP\n•\nFloor space: 1400 x 520 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_8.pdf",
+    "page": 1
+  },
+  {
+    "text": "LATHE MACHINE  |  MACHINE SPECIFICATIONS  |  LATHE 9\nSource: Mechanical Engineering Workshop, GCOE Nashik - equipment nameplate record.\nPage 1\nMachine Specifications\nCenter Lathe Machine - Lathe 9 (Gronewegan Machine Tools)\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\n1. Equipment Details\n•\nName of equipment: Center Lathe Machine\n•\nName of supplier: Yadav Trading, Bhavnagar\n•\nDate of purchase: 13/10/2012\n•\nDept DSR No.: 23 (DSR Pg. No. 002)\n•\nLab DSR No.: GCOE/WS/EM/022/LM-12/13 (DSR Pg. No. 019)\n2. Technical Specifications\n•\nMake: Gronewegan Machine Tools\n•\nType of bed: Gap bed\n•\nCenter height: 140 mm\n•\nSwing over bed: 280 mm\n•\nDistance between centres: 720 mm\n•\nWidth of bed: 260 mm\n•\nLength of bed: 1130 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 14\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 34-1800 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 1740 x 520 (Sq. mm)\n3.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_9.pdf",
+    "page": 1
+  },
+  {
+    "text": "260 mm\n•\nLength of bed: 1130 mm\n•\nTailstock sleeve: MT3\n•\nNumber of spindle speeds: 14\n•\nSpindle bore: 40 mm\n•\nSpindle speed range: 34-1800 RPM\n•\nMain motor: 3 HP\n•\nFloor space: 1740 x 520 (Sq. mm)\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the chuck.\n3\nEnsure removal of chuck key before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nThe lathe is a machine tool used principally for shaping pieces of metal.",
+    "machine_type": "lathe",
+    "machine_name": "Lathe Machine",
+    "document_type": "specifications",
+    "source": "Lathe_9.pdf",
+    "page": 1
+  },
+  {
+    "text": "AUTOMATIC DRILLING MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nFunctions & Maintenance\nMachine functions, operation and recommended maintenance practices for the automatic drilling\nmachine\nUnderstand machine functions, operation and recommended maintenance practices.\n1. Main Parts and Their Functions\nPart\nFunction\nBase\nHeavy cast-iron foundation with T slots; carries the pillar and can hold tall or\nlarge work directly.\nPillar (column)\nVertical column that supports the drill head and guides the table up and down.\nDrill head and guard\nHouses the speed gearbox and feed mechanism; the hinged cover must stay\nclosed while running.\nSpindle and quill\nRotates the drill and moves it down into the work; has a Morse taper to hold\ntaper-shank drills or a chuck.\nSpeed selector\nLever / knob that selects the spindle speed to suit drill size and material.\nFeed lever and\nhand-wheel",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "s it down into the work; has a Morse taper to hold\ntaper-shank drills or a chuck.\nSpeed selector\nLever / knob that selects the spindle speed to suit drill size and material.\nFeed lever and\nhand-wheel\nGives manual feed for sensitive drilling and for starting a hole.\nAutomatic feed\nmechanism\nFeeds the drill at a set rate per revolution and can be set to stop at a preset\ndepth.\nDepth stop\nLimits the spindle travel so that holes are drilled to the required depth.\nRound work table\nT-slotted table that carries the vice; swings and can be raised, lowered and\nlocked on the pillar.\nVice\nHolds the job firmly during drilling.\nMain motor and control\npanel\nMotor drives the spindle; panel has power, stop and light switches.\nCoolant system\nTank and pump supply coolant to the drill point to cool the tool and wash away\nchips.\n2. Manual Feed and Automatic Feed\nFeed type\nHow it works\nBest used for\nManual feed\nOperator turns the feed lever /\nhand-wheel\nSpot drilling, small drills, hard spots, feel for",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "ol and wash away\nchips.\n2. Manual Feed and Automatic Feed\nFeed type\nHow it works\nBest used for\nManual feed\nOperator turns the feed lever /\nhand-wheel\nSpot drilling, small drills, hard spots, feel for\nthe cut\nAutomatic feed\nMachine feeds the drill at a fixed rate\nper revolution\nRepeat holes, larger drills, uniform hole\nquality and less operator effort",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 1
+  },
+  {
+    "text": "AUTOMATIC DRILLING MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\n3. Operations Performed\nOperation\nDescription\nDrilling\nProducing a round hole in the workpiece.\nReaming\nFinishing a drilled hole to an accurate size and fine finish.\nCounter-boring\nEnlarging the top of a hole with a flat bottom for bolt heads.\nCountersinking\nMaking a conical recess at the hole entry for countersunk screws.\nSpot-facing\nMachining a flat seat around a hole.\nTapping\nCutting internal threads in a drilled hole (at low speed).\n4. Typical Cutting Parameters (HSS Drill, Mild Steel)\nDrill diameter\nCutting speed (m/min)\nFeed (mm/rev)\n3 - 6 mm\n20 - 25\n0.05 - 0.10\n6 - 12 mm\n20 - 25\n0.10 - 0.18\n12 - 18 mm\n20 - 25\n0.15 - 0.25\n18 - 25 mm\n20 - 25\n0.20 - 0.30\nFormula: RPM = (Cutting speed x 1000) / (3.14 x Drill diameter in mm). Example: 25 m/min with a 12\nmm drill gives about 660 RPM.",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "10 - 0.18\n12 - 18 mm\n20 - 25\n0.15 - 0.25\n18 - 25 mm\n20 - 25\n0.20 - 0.30\nFormula: RPM = (Cutting speed x 1000) / (3.14 x Drill diameter in mm). Example: 25 m/min with a 12\nmm drill gives about 660 RPM. Use lower speeds for harder materials and larger drills, and higher\nspeeds for aluminium and brass.\n5. Basic Operating Procedure\n1\nInspect the machine, guard cover and stop button; keep the cables and floor around the machine\nclear.\n2\nFit the job firmly in the vice and clamp the vice to the table; place a wooden or metal packing under\nthe job for through holes.\n3\nFit the drill properly (clean taper, fully seated) or fit it in the chuck.\n4\nRaise or lower the table, then lock it so the drill is just above the marked centre.\n5\nSelect the spindle speed with the machine stopped, and select the feed rate.\n6\nSet the depth stop to the required hole depth.\n7\nStart the machine, spot the hole with manual feed, then engage the automatic feed (use coolant).\n8",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "th the machine stopped, and select the feed rate.\n6\nSet the depth stop to the required hole depth.\n7\nStart the machine, spot the hole with manual feed, then engage the automatic feed (use coolant).\n8\nOn deep holes withdraw the drill from time to time to clear chips; disengage the feed near\nbreak-through.\n9\nStop the machine, remove the job and drill, and clean the machine.",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 2
+  },
+  {
+    "text": "AUTOMATIC DRILLING MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 3\n6. Maintenance Schedule\nFrequency\nTask\nDaily (before use)\nCheck gear head oil level; oil the pillar and sliding parts; clean the table and vice;\ncheck coolant level; test the stop button; check the guard cover.\nDaily (after use)\nRemove chips with a brush (never compressed air); wipe the table and pillar; lower\nthe table and lock it; switch off the supply.\nWeekly\nGrease the table elevating screw / rack and bearings; check the vice and clamping\nlever; clean the coolant filter.\nMonthly\nCheck the automatic feed engagement and depth stop; check drive belt or coupling\ncondition; check electrical cables, plugs and switches.\nEvery 6 months\nChange gear head oil; check spindle bearings and runout; clean the coolant tank\nand replace the coolant.\nYearly\nCheck that the spindle is square to the table; check the quill return spring and the",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "hs\nChange gear head oil; check spindle bearings and runout; clean the coolant tank\nand replace the coolant.\nYearly\nCheck that the spindle is square to the table; check the quill return spring and the\ntable lock; professional service.\n7. Recommended Lubrication\nPoint\nLubricant\nInterval\nGear head / speed gearbox\nISO VG 68 gear oil (or as per OEM)\nCheck daily, change every 6\nmonths\nPillar and sliding surfaces\nWay oil ISO VG 68\nDaily\nElevating screw / rack, bearings\nLithium grease NLGI-2\nWeekly\nQuill and spindle\nAs per OEM manual\nAs per OEM manual\nCoolant\nSoluble oil emulsion (5 - 8%)\nReplace every 4 - 6 weeks",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 3
+  },
+  {
+    "text": "AUTOMATIC DRILLING MACHINE  |  FUNCTIONS & MAINTENANCE\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 4\n8. Common Problems and Remedies\nProblem\nLikely cause\nRemedy\nHole off position or\noversize\nDrill ground unevenly, job or table\nnot locked\nRegrind the drill; clamp the job, table\nand vice firmly\nDrill breaks\nFeed too high, chips packed, job\nmoved\nReduce feed; withdraw to clear chips;\nclamp rigidly\nTaper shank slips\nDirty or damaged taper\nClean the taper and socket; replace if\nworn\nAutomatic feed does not\nengage or slips\nWorn clutch, wrong feed selection\nSelect the feed correctly; adjust or\nrepair the clutch\nTable drops or moves\nClamp lever loose\nTighten the table lock; check the\nelevating mechanism\nSpindle overheats or is\nnoisy\nLow oil, excess speed\nTop up oil; reduce speed; check\nbearings\nMotor trips\nHeavy cut, low voltage\nReduce feed; check the supply",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "maintenance",
+    "source": "Functions_and_Maintenance.pdf",
+    "page": 4
+  },
+  {
+    "text": "AUTOMATIC DRILLING MACHINE  |  SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 1\nSafety & Precautions\nEssential safety guidelines and precautions for automatic drilling machine operation\nWARNING: A rotating drill can catch clothing, hair or gloves instantly, and a job that spins with the drill\ncan cause serious injury. Never operate the machine without training and authorisation.\n1. Personal Protective Equipment (PPE)\n•\nWhite safety goggles - always worn; chips can fly at high speed.\n•\nClose-fitting clothing - sleeves rolled above the elbow or buttoned at the wrist.\n•\nSafety shoes with steel toe caps to protect against falling jobs.\n•\nHair tied back or covered with a cap.\n•\nNo gloves, rings, watches, bracelets, necklaces or ties while the spindle is rotating.\n•\nGloves only for handling the machined job after the machine has stopped.\n2. Before Starting the Machine\n•",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "p.\n•\nNo gloves, rings, watches, bracelets, necklaces or ties while the spindle is rotating.\n•\nGloves only for handling the machined job after the machine has stopped.\n2. Before Starting the Machine\n•\nCheck that the guard cover is closed and the stop button and light switch work.\n•\nFit the job firmly in the vice and clamp the vice to the table; never hold the job by hand.\n•\nFit the drill properly and make sure it is sharp and not bent or damaged.\n•\nRemove any drift, chuck key or tool from the spindle area before switching on.\n•\nLock the table and the table clamp lever; place packing under the job for through holes.\n•\nSet the depth stop so the drill cannot hit the table, vice or base.\n•\nSelect the speed with the machine stopped; keep power cables off the floor and clear of the\nmachine.\n3. During Operation\n•\nKeep hands, hair and clothing away from the rotating drill and spindle.\n•\nDo not touch the feed lever or hand-wheel while the automatic feed is running unless you intend to\nstop it.",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "uring Operation\n•\nKeep hands, hair and clothing away from the rotating drill and spindle.\n•\nDo not touch the feed lever or hand-wheel while the automatic feed is running unless you intend to\nstop it.\n•\nNever remove chips by hand; stop the machine and use a brush or hook.\n•\nReduce the feed as the drill breaks through the bottom of the hole.\n•\nUse cutting fluid where needed and withdraw the drill on deep holes to clear chips.\n•\nDo not stop the spindle by hand; do not measure or adjust the job while the spindle is rotating.\n•\nDo not leave the machine running unattended.\n4. After Operation\n•\nSwitch off the machine and wait until the spindle stops completely.\n•\nRemove the drill and the job carefully; both may be hot and sharp (wear gloves now).\n•\nClean the machine and vice, dispose of chips properly and lubricate the sliding parts.",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 1
+  },
+  {
+    "text": "AUTOMATIC DRILLING MACHINE  |  SAFETY & PRECAUTIONS\nReference document - verify values against your machine's nameplate and OEM manual.\nPage 2\n•\nLower and lock the table, switch off the main supply and report any fault to the supervisor.\n5. Hazards and Preventive Measures\nHazard\nPossible injury\nPrevention\nEntanglement in the rotating\ndrill / spindle\nSevere cuts, crushing,\namputation\nNo loose clothing or gloves; tie hair; keep clear\nJob spinning with the drill\nCuts, fractures\nClamp the job in the vice and the vice to the\ntable\nFlying chips and coolant\nEye injury, burns\nWhite goggles; chip guard; never clear chips\nby hand\nDrill breakage\nImpact, cuts\nCorrect speed and feed; withdraw to clear\nchips; reduce feed at break-through\nDrilling into the table or vice\nDamage, flying\nfragments\nSet the depth stop; use packing under the job\nOpen guard or exposed drive\nEntanglement, crushing\nKeep the head cover closed and secured\nTrailing cables on the floor\nTripping, electric shock",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "fragments\nSet the depth stop; use packing under the job\nOpen guard or exposed drive\nEntanglement, crushing\nKeep the head cover closed and secured\nTrailing cables on the floor\nTripping, electric shock\nKeep cables tidy and off the floor; check\ninsulation and earthing\nSlips and falls\nFractures, bruises\nKeep the floor free of oil, coolant and chips\n6. Safety Signs and Their Meaning\nColour\nMeaning\nExample\nRed\nProhibition / emergency stop\nDo not operate; stop button\nYellow\nWarning / caution\nRotating spindle; moving parts\nBlue\nMandatory action\nWear goggles; wear safety shoes\nGreen\nSafe condition / first aid\nFirst-aid box; \"Be careful\" notices\n7. Emergency Procedure\n1\nPress the stop button or emergency stop immediately.\n2\nSwitch off the main power supply.\n3\nProvide first aid and call for help; do not move a seriously injured person unless there is danger.\n4\nInform the supervisor and report the incident in the accident register.\n5",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "he main power supply.\n3\nProvide first aid and call for help; do not move a seriously injured person unless there is danger.\n4\nInform the supervisor and report the incident in the accident register.\n5\nIn case of fire, use a CO2 or dry powder extinguisher; never use water on electrical or oil fires.\nGolden rule: If you are not sure how to do something safely, stop the machine and ask before you\nproceed.",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "safety",
+    "source": "Safety_and_Precautions.pdf",
+    "page": 2
+  },
+  {
+    "text": "AUTOMATIC DRILLING MACHINE  |  MACHINE SPECIFICATIONS\nGeneralized specification sheet (no nameplate card available) - verify values on the machine.\nPage 1\nMachine Specifications\nAutomatic Drilling Machine - generalized specifications and important information\nGURU GOBIND SINGH FOUNDATION'S\nGURU GOBIND SINGH COLLEGE OF ENGINEERING AND RESEARCH CENTRE, NASHIK\nDEPARTMENT OF MECHANICAL ENGINEERING - WORKSHOP\nNote: A detailed nameplate card was not available for this machine. The specifications below are\ngeneralized, typical values for a pillar-type automatic (power-feed) drilling machine. Please verify\nthem against the machine before official use.\n1. Equipment Details\n•\nName of equipment: Automatic Drilling Machine\n•\nType: Pillar (column) type drilling machine with automatic power feed\n•\nMarkings seen on the machine: \"YKD TYPE\" (head plate), \"Young Kwang\" (cast on the head)\n•\nLocation: Mechanical Engineering Workshop, GCOE Nashik\n2. Technical Specifications (Typical)\n•",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "c power feed\n•\nMarkings seen on the machine: \"YKD TYPE\" (head plate), \"Young Kwang\" (cast on the head)\n•\nLocation: Mechanical Engineering Workshop, GCOE Nashik\n2. Technical Specifications (Typical)\n•\nDrilling capacity: up to approx. 25 mm (in mild steel)\n•\nSpindle taper: Morse taper, approx. MT 3\n•\nNumber of spindle speeds: approx. 6 - 12\n•\nSpindle speed range: approx. 100 - 1500 RPM\n•\nSpindle (quill) travel: approx. 150 mm\n•\nFeed: manual lever feed and automatic power feed (approx. 0.05 - 0.40 mm/rev)\n•\nWork table: round table with T slots, approx. 400 - 500 mm diameter\n•\nBase table: rectangular base with T slots for tall or large work\n•\nTable adjustment: raised and lowered on the pillar by crank handle, locked with a clamp lever\n•\nMain motor: approx. 1.5 - 3 HP, 3-phase, 415 V, 50 Hz\n•\nCoolant system: coolant tank with a small pump motor\n•\nControls: power push button, red stop button, ON / OFF light switch\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  },
+  {
+    "text": "oolant system: coolant tank with a small pump motor\n•\nControls: power push button, red stop button, ON / OFF light switch\n3. Operating Instructions\n1\nUse the machine under guidance of the instructor.\n2\nEnsure proper fitting of the job in the vice.\n3\nEnsure proper fitting of the drill bit before starting the machine.\n4\nUse white goggles for eye protection.\n5\nUse gloves for handling the machined job.\n4. Use of the Equipment\n•\nTo drill holes of various sizes in small to medium work pieces, with manual or automatic feed. It is\nalso used for reaming, counter-boring, countersinking and tapping.",
+    "machine_type": "automatic_drilling",
+    "machine_name": "Automatic Drilling Machine",
+    "document_type": "specifications",
+    "source": "Machine_Specifications.pdf",
+    "page": 1
+  }
+]

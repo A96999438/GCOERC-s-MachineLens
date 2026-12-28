@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f1ea">
+    <meta name="description" content="GCOERC's MachineLens: choose a machine to explore AI component detection, specifications, maintenance and safety guides.">
+    <title>GCOERC's MachineLens</title>
+    <link rel="icon" type="image/png" href="static/images/machinelens-favicon.png">
+    <link rel="stylesheet" href="static/css/home.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-container">
+        <a href="/" class="brand">
+            <img src="static/images/machinelens-favicon.png" alt="" class="brand-mark">
+            <span class="brand-text"><b>MachineLens</b><small>GCOERC · Mechanical Workshop</small></span>
+        </a>
+        <nav class="main-navigation" aria-label="Main">
+            <a href="#top" class="nav-link active">Home</a>
+            <a href="#machines" class="nav-link">Machines</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="/assistant/" class="nav-link">AI Assistant</a>
+        </nav>
+        <div class="machine-status" title="Status of the machine websites">
+            <span class="status-dot" id="summaryDot"></span>
+            <div>
+                <small>SYSTEM STATUS</small>
+                <strong id="summaryText">Checking…</strong>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main id="top">
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <p class="eyebrow">GCOERC · Mechanical Workshop</p>
+            <h1>GCOERC's MachineLens</h1>
+            <p class="hero-by">By Dept. of AI&amp;DS</p>
+            <p class="hero-description">
+                One place to reach every machine website. Pick a machine below to identify its
+                components with AI, read its specifications, and learn its maintenance and safety practices.
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-solid" href="#machines">Explore machines <span>→</span></a>
+                <a class="btn btn-line" href="/assistant/">Ask the AI assistant</a>
+            </div>
+        </div>
+        <figure class="hero-figure">
+            <div class="hero-photo" role="img" aria-label="The GCOERC mechanical workshop"></div>
+            <figcaption>The GCOERC mechanical workshop</figcaption>
+        </figure>
+    </section>
+
+    <section class="steps" aria-label="How it works">
+        <ol>
+            <li><span>01</span><h3>Capture</h3><p>Use the camera or upload a photo of the machine.</p></li>
+            <li><span>02</span><h3>Identify</h3><p>A trained YOLO model labels each component it can see.</p></li>
+            <li><span>03</span><h3>Learn</h3><p>Read specifications, maintenance and safety guides, or ask the assistant.</p></li>
+        </ol>
+    </section>
+
+    <section class="machine-guide" id="machines">
+        <div class="section-heading">
+            <div>
+                <p class="section-label">THE WORKSHOP</p>
+                <h2>Choose a machine</h2>
+            </div>
+            <p class="section-description">
+                Each entry opens that machine's own MachineLens website. A green dot means the
+                website is running; a red dot means it is currently unavailable.
+            </p>
+        </div>
+        <div class="guide-grid" id="machineGrid"></div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="about-grid">
+            <div>
+                <p class="section-label">ABOUT</p>
+                <h2>An AI learning companion for the workshop</h2>
+                <p>
+                    MachineLens is an AI-powered learning platform for the mechanical workshop. Capture or upload a
+                    photo of a machine and the trained YOLO model labels its components, alongside the machine's
+                    specifications, functions &amp; maintenance, and safety &amp; precautions documents.
+                </p>
+                <p>
+                    The AI assistant answers questions from the workshop's own technical documents first, and uses
+                    general engineering knowledge when the documents do not cover a topic.
+                </p>
+            </div>
+            <dl class="about-list">
+                <div><dt>01</dt><dd><b>MachineLens</b><span>Component detection by camera or upload</span></dd></div>
+                <div><dt>02</dt><dd><b>Specifications</b><span>Technical details of each machine</span></dd></div>
+                <div><dt>03</dt><dd><b>Functions &amp; Maintenance</b><span>How the machine works and is looked after</span></dd></div>
+                <div><dt>04</dt><dd><b>Safety &amp; Precautions</b><span>Guidance for operating it safely</span></dd></div>
+            </dl>
+        </div>
+    </section>
+
+</main>
+
+<section class="developers-section" id="developers" aria-labelledby="developers-title">
+    <div class="developers-inner">
+        <div class="developers-heading">
+            <p class="section-label">THE PEOPLE BEHIND THE PROJECT</p>
+            <h2 id="developers-title">Designed and developed by our team.</h2>
+            <p>GCOERC's MachineLens is a final-year project created by students of Artificial Intelligence &amp; Data Science Engineering, with faculty guidance.</p>
+        </div>
+
+        <div class="developers-content">
+            <div class="developer-team">
+                <span class="developer-role">PROJECT TEAM</span>
+                <p class="developer-team-names">Aman Patel <span>·</span> Adan Shaikh <span>·</span> Farid Khan <span>·</span> Murtuza Shaikh</p>
+            </div>
+            <div class="developer-guide">
+                <span class="developer-role">PROJECT GUIDE</span>
+                <h3>Dr. Umakant Butkar</h3>
+            </div>
+        </div>
+        <div class="developers-meta">
+            <span>Department of Artificial Intelligence &amp; Data Science Engineering</span>
+            <span>Academic Year 2026–27 · Developed in 2026</span>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <span>GCOERC's MachineLens · Workshop Intelligence System</span>
+        <span>Developed by the Final-Year AI&amp;DS Team</span>
+    </div>
+</footer>
+
+<script src="static/js/home.js"></script>
+<script src="static/js/agent-config.js"></script>
+<script src="static/js/agent-fab.js" defer></script>
+</body>
+</html>

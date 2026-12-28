@@ -1,0 +1,116 @@
+/* GCOERC MachineLens - shared design system (machine websites)
+   Warm paper background, ink text, one rust accent. */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+
+:root {
+    --paper: #f4f1ea;
+    --paper-2: #ebe6db;
+    --surface: #fbfaf6;
+    --ink: #1c2530;
+    --ink-2: #4a5663;
+    --ink-3: #6f7a86;
+    --line: #d9d2c4;
+    --line-strong: #b8af9e;
+    --accent: #b8461a;
+    --accent-dark: #93360f;
+    --accent-soft: #f3ded2;
+    --slate: #22303f;
+    --ok: #2e7d4f;
+    --bad: #b23a2e;
+
+    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+    --font-body: "IBM Plex Sans", "Segoe UI", system-ui, Arial, sans-serif;
+    --font-mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+
+    --header-height: 78px;
+    --container-width: 1240px;
+    --radius: 3px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    line-height: 1.55;
+    min-height: 100vh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: var(--font-display); font-weight: 500; }
+a { color: inherit; text-decoration: none; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+::selection { background: var(--accent-soft); }
+
+::-webkit-scrollbar { width: 9px; }
+::-webkit-scrollbar-track { background: var(--paper-2); }
+::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+/* HEADER */
+.site-header {
+    height: var(--header-height);
+    position: relative;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+}
+.header-container {
+    max-width: var(--container-width);
+    height: 100%;
+    margin: auto;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.brand { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+.brand-mark { width: 44px; height: 44px; object-fit: contain; display: block; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.brand-text b { font-family: var(--font-display); font-size: 22px; font-weight: 600; letter-spacing: -.3px; }
+.brand-text small { margin-top: 4px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--ink-3); }
+
+.main-navigation { display: flex; align-items: stretch; gap: 4px; margin-left: auto; height: 100%; }
+.nav-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    color: var(--ink-2);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color .2s;
+}
+.nav-link:hover { color: var(--ink); }
+.nav-link.active { color: var(--ink); }
+.nav-link.active::after {
+    content: "";
+    position: absolute; left: 14px; right: 14px; bottom: -1px;
+    height: 2px; background: var(--accent);
+}
+
+.machine-status {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--paper);
+}
+.machine-status small { display: block; font-family: var(--font-mono); font-size: 9px; letter-spacing: 1.4px; color: var(--ink-3); }
+.machine-status strong { display: block; font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: .6px; }
+.status-dot { width: 8px; height: 8px; flex-shrink: 0; border-radius: 50%; background: var(--ok); }
+.status-dot.off { background: var(--bad); }
+
+@media (max-width: 900px) {
+    :root { --header-height: 66px; }
+    .header-container { padding: 0 18px; }
+    .main-navigation { display: none; }
+    .machine-status { margin-left: auto; padding: 7px 10px; }
+}
+@media (max-width: 500px) {
+    .brand-text small { display: none; }
+    .machine-status div { display: none; }
+}

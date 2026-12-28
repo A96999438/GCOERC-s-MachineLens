@@ -1,0 +1,13 @@
+"""Start MachineLens:  python run.py  ->  http://127.0.0.1:8000"""
+import os
+
+import uvicorn
+
+from app.core import settings  # noqa: F401  (loads .env)
+
+if __name__ == "__main__":
+    uvicorn.run(
+        "app.main:app",
+        host=os.getenv("HOST", "127.0.0.1"),
+        port=int(os.getenv("PORT", "8000")),
+    )

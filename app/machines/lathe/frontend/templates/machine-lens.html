@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link
+    rel="icon"
+    type="image/png"
+    href="{{ root ~ '/static/' ~ ('images/machinelens-favicon.png') }}"
+>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        MachineLens | {{ machine_id }}
+    </title>
+
+
+    <link
+        rel="stylesheet"
+        href="{{ root ~ '/static/' ~ ('css/global.css') }}"
+    >
+
+    <link
+        rel="stylesheet"
+        href="{{ root ~ '/static/' ~ ('css/machine-lens.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+         ===================================================== -->
+
+    <header class="ml-header">
+
+        <div class="ml-header-left">
+
+            <a
+                href="{{ root }}/"
+                class="ml-back-btn"
+                aria-label="Back to machine"
+            >
+                <span>←</span>
+            </a>
+
+
+            <div class="ml-brand">
+
+                <img
+                    src="{{ root ~ '/static/' ~ ('images/machinelens-favicon.png') }}"
+                    alt="GCOERC MachineLens"
+                    class="ml-logo"
+                >
+
+
+                <div class="ml-brand-text">
+
+                    <span class="ml-brand-name">
+                        MachineLens
+                    </span>
+
+                    <span class="ml-brand-subtitle">
+                        GCOERC's Machine Intelligence
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="machine-badge">
+
+            <span class="status-dot"></span>
+
+            <span>
+                {{ machine_name }}
+            </span>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+         ===================================================== -->
+
+    <main class="machine-lens-page">
+
+
+        <!-- =================================================
+             INTRO
+             ================================================= -->
+
+        <section class="ml-intro">
+
+            <div>
+
+                <span class="section-eyebrow">
+                    MACHINE COMPONENT IDENTIFICATION
+                </span>
+
+
+                <h1>
+
+                    Explore
+
+                    <span>
+                        {{ machine_id }}
+                    </span>
+
+                    with MachineLens
+
+                </h1>
+
+
+                <p>
+                    Identify machine components using
+                    AI-powered visual detection and explore
+                    their purpose, function and significance.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             DETECTION MODES
+             ================================================= -->
+
+        <section class="detection-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-number">
+                        01
+                    </span>
+
+
+                    <div>
+
+                        <h2>
+                            Choose Detection Mode
+                        </h2>
+
+                        <p>
+                            Select how you want to identify
+                            components.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="detection-modes">
+
+
+                <!-- CAPTURE -->
+
+                <button
+                    class="mode-card active"
+                    data-mode="capture"
+                    id="captureMode"
+                    type="button"
+                >
+
+                    <div class="mode-icon">
+                        <span>⌾</span>
+                    </div>
+
+
+                    <div class="mode-content">
+
+                        <h3>
+                            Capture & Detect
+                        </h3>
+
+                        <p>
+                            Open the camera, capture an image
+                            and identify visible machine
+                            components.
+                        </p>
+
+                    </div>
+
+
+                    <span class="mode-arrow">
+                        →
+                    </span>
+
+                </button>
+
+
+
+                <!-- UPLOAD -->
+
+                <button
+                    class="mode-card"
+                    data-mode="upload"
+                    id="uploadMode"
+                    type="button"
+                >
+
+                    <div class="mode-icon">
+                        <span>↑</span>
+                    </div>
+
+
+                    <div class="mode-content">
+
+                        <h3>
+                            Upload & Detect
+                        </h3>
+
+                        <p>
+                            Select an existing machine image
+                            and detect its components.
+                        </p>
+
+                    </div>
+
+
+                    <span class="mode-arrow">
+                        →
+                    </span>
+
+                </button>
+
+
+
+                <!-- REAL TIME -->
+
+                <button
+                    class="mode-card"
+                    data-mode="realtime"
+                    id="realtimeMode"
+                    type="button"
+                >
+
+                    <div class="mode-icon">
+                        <span>◉</span>
+                    </div>
+
+
+                    <div class="mode-content">
+
+                        <h3>
+                            Real-Time Detection
+                        </h3>
+
+                        <p>
+                            Analyse the machine continuously
+                            through your camera.
+                        </p>
+
+                    </div>
+
+
+                    <span class="mode-arrow">
+                        →
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             WORKSPACE
+             ================================================= -->
+
+        <section class="workspace-section">
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-number">
+                        02
+                    </span>
+
+
+                    <div>
+
+                        <h2>
+                            Detection Workspace
+                        </h2>
+
+                        <p>
+                            Capture or provide an image to begin
+                            identification.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="detection-status"
+                    id="detectionStatus"
+                >
+
+                    <span class="status-dot"></span>
+
+                    <span id="statusText">
+                        Ready
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="workspace-grid">
+
+
+                <!-- =================================================
+                     CAMERA / IMAGE PANEL
+                     ================================================= -->
+
+                <div class="camera-panel">
+
+
+                    <div class="panel-topbar">
+
+                        <div class="panel-title">
+
+                            <span
+                                class="panel-live-dot"
+                            ></span>
+
+                            <span id="workspaceTitle">
+                                Camera Workspace
+                            </span>
+
+                        </div>
+
+
+                        <span class="panel-label">
+                            AI DETECTION
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- CAMERA AREA -->
+
+                    <div
+                        class="camera-area"
+                        id="cameraArea"
+                    >
+
+
+                        <!-- LIVE CAMERA -->
+
+                        <video
+                            id="cameraVideo"
+                            autoplay
+                            playsinline
+                            muted
+                        ></video>
+
+
+
+                        <!-- IMAGE PREVIEW -->
+
+                        <img
+                            id="previewImage"
+                            class="preview-image"
+                            alt="Detection preview"
+                        >
+
+
+
+                        <!-- DETECTION BOX OVERLAY -->
+
+                        <canvas
+                            id="detectionCanvas"
+                        ></canvas>
+
+
+
+                        <!-- PLACEHOLDER -->
+
+                        <div
+                            class="camera-placeholder"
+                            id="cameraPlaceholder"
+                        >
+
+                            <div class="camera-placeholder-icon">
+                                ⌾
+                            </div>
+
+
+                            <h3>
+                                Camera Ready
+                            </h3>
+
+
+                            <p>
+                                Start the camera to capture
+                                a machine image.
+                            </p>
+
+                        </div>
+
+
+
+                        <!-- PROCESSING -->
+
+                        <div
+                            class="processing-overlay"
+                            id="processingOverlay"
+                        >
+
+                            <div class="loader"></div>
+
+                            <span>
+                                Analysing machine...
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- CAMERA CONTROLS -->
+
+                    <div class="camera-controls">
+
+
+                        <button
+                            class="secondary-btn"
+                            id="startCameraBtn"
+                            type="button"
+                        >
+
+                            <span>
+                                ⌾
+                            </span>
+
+                            Start Camera
+
+                        </button>
+
+
+
+                        <button
+                            class="primary-btn capture-btn"
+                            id="captureBtn"
+                            type="button"
+                            disabled
+                        >
+
+                            <span>
+                                ●
+                            </span>
+
+                            Capture & Detect
+
+                        </button>
+
+
+
+                        <button
+                            class="secondary-btn"
+                            id="clearImageBtn"
+                            type="button"
+                        >
+
+                            Clear
+
+                        </button>
+
+                    </div>
+
+
+
+                    <!-- FILE INPUT -->
+
+                    <input
+                        type="file"
+                        id="imageUpload"
+                        accept="image/*"
+                        hidden
+                    >
+
+                </div>
+
+
+
+                <!-- =================================================
+                     COMPONENT PANEL
+                     ================================================= -->
+
+                <aside class="components-panel">
+
+
+                    <div class="components-header">
+
+                        <div>
+
+                            <span class="panel-label">
+                                IDENTIFIED COMPONENTS
+                            </span>
+
+
+                            <h3>
+                                Detected Components
+                            </h3>
+
+                        </div>
+
+
+                        <div
+                            class="component-count"
+                            id="componentCount"
+                        >
+                            0
+                        </div>
+
+                    </div>
+
+
+
+                    <div
+                        class="component-list"
+                        id="componentList"
+                    >
+
+
+                        <!-- EMPTY STATE -->
+
+                        <div
+                            class="component-empty"
+                            id="componentEmpty"
+                        >
+
+                            <div class="empty-icon">
+                                ◌
+                            </div>
+
+
+                            <h4>
+                                No components detected
+                            </h4>
+
+
+                            <p>
+                                Detected components will appear
+                                here after analysis.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="component-footer">
+
+                        <span>
+                            AI-assisted identification
+                        </span>
+
+
+                        <span class="footer-dot"></span>
+
+
+                        <span>
+                            {{ machine_name }}
+                        </span>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         COMPONENT DETAIL MODAL
+         ===================================================== -->
+
+    <div
+        class="detail-modal"
+        id="detailModal"
+        aria-hidden="true"
+    >
+
+
+        <div
+            class="modal-backdrop"
+            id="modalBackdrop"
+        ></div>
+
+
+
+        <div class="detail-card">
+
+
+            <button
+                class="modal-close"
+                id="modalClose"
+                type="button"
+                aria-label="Close"
+            >
+                ×
+            </button>
+
+
+
+            <div class="detail-header">
+
+                <span class="detail-label">
+                    COMPONENT INFORMATION
+                </span>
+
+
+                <h2 id="detailTitle">
+                    Component
+                </h2>
+
+            </div>
+
+
+
+            <div class="detail-divider"></div>
+
+
+
+            <div class="detail-body">
+
+                <p id="detailDescription">
+                    Component information will appear here.
+                </p>
+
+            </div>
+
+
+
+            <div class="detail-footer">
+
+                <span class="detail-machine">
+                    {{ machine_name }}
+                </span>
+
+
+                <button
+                    class="modal-done-btn"
+                    id="modalDone"
+                    type="button"
+                >
+                    Done
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         
+         VERY IMPORTANT:
+         camera.js MUST load first.
+         machine-lens.js uses window.MachineLensCamera.
+         ===================================================== -->
+
+    <script>
+        window.MACHINE_NAME = {{ machine_name|tojson }};
+    </script>
+
+    <script>window.MACHINE_BASE = {{ root|tojson }};</script>
+    <script
+        src="{{ root ~ '/static/' ~ ('js/camera.js') }}"
+    ></script>
+
+    <script
+        src="{{ root ~ '/static/' ~ ('js/machine-data.js') }}"
+    ></script>
+
+
+    <script
+        src="{{ root ~ '/static/' ~ ('js/machine-lens.js') }}"
+    ></script>
+
+
+    <script src="{{ root ~ '/static/' ~ ('js/agent-config.js') }}"></script>
+    <script src="{{ root ~ '/static/' ~ ('js/agent-fab.js') }}" defer></script>
+</body>
+
+</html>

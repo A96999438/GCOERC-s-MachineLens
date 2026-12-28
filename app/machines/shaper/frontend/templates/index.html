@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link
+    rel="icon"
+    type="image/png"
+    href="{{ root ~ '/static/' ~ ('images/machinelens-favicon.png') }}"
+>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f4f1ea">
+
+    <meta name="description"
+          content="GCOERC's MachineLens - AI-powered machine component identification and technical learning platform.">
+
+    <title>{{ machine_name }} | GCOERC's MachineLens</title>
+
+    <!-- Global Styles -->
+    <link rel="stylesheet"
+          href="{{ root ~ '/static/' ~ ('css/global.css') }}">
+
+    <!-- Home Page Styles -->
+    <link rel="stylesheet"
+          href="{{ root ~ '/static/' ~ ('css/home.css') }}">
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+         ===================================================== -->
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="{{ root }}/" class="brand">
+                <img src="{{ root ~ '/static/' ~ ('images/machinelens-favicon.png') }}" alt="" class="brand-mark">
+                <span class="brand-text"><b>MachineLens</b><small>GCOERC · Mechanical Workshop</small></span>
+            </a>
+            <nav class="main-navigation">
+                <a href="{{ root }}/" class="nav-link active">Home</a>
+                <a href="{{ root }}/machine-lens" class="nav-link">MachineLens</a>
+                <a href="{{ root }}/specifications" class="nav-link">Specifications</a>
+                <a href="{{ root }}/maintenance" class="nav-link">Maintenance</a>
+                <a href="{{ root }}/safety" class="nav-link">Safety</a>
+            </nav>
+            <div class="machine-status">
+                <span class="status-dot"></span>
+                <div><small>MACHINE</small><strong>{{ machine_id }}</strong></div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+         ===================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO SECTION
+             ================================================= -->
+
+        <section class="hero-section">
+            <div class="hero-content">
+                <p class="machine-category">{{ machine.category }}</p>
+                <h1>{{ machine.name }}</h1>
+                <p class="hero-description">{{ machine.description }}</p>
+                <div class="hero-meta">
+                    <span><i class="status-dot"></i>Available</span>
+                    <span>Mechanical Workshop · GCOERC</span>
+                </div>
+                <a class="hero-cta" href="{{ root }}/machine-lens">Open MachineLens <span>→</span></a>
+            </div>
+            <figure class="hero-figure">
+                <div class="hero-photo" role="img" aria-label="{{ machine.name }}" style="background-image:url('{{ root ~ '/static/' ~ ('images/machine-hero.jpg') }}')"></div>
+                <figcaption>Fig. 1 — {{ machine.name }}, GCOERC mechanical workshop</figcaption>
+            </figure>
+        </section>
+
+
+
+        <!-- =================================================
+             MACHINE GUIDE
+             ================================================= -->
+
+        <section class="machine-guide">
+
+
+            <!-- Section Heading -->
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">
+
+                        MACHINE GUIDE
+
+                    </p>
+
+
+                    <h2>
+
+                        Explore this machine
+
+                    </h2>
+
+                </div>
+
+
+                <p class="section-description">
+
+                    {{ machine.guide_description }}
+
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 GUIDE CARDS
+                 ================================================= -->
+
+            <div class="guide-grid">
+
+
+                <!-- =============================================
+                     MACHINE LENS
+                     ============================================= -->
+
+                <a href="{{ root }}/machine-lens"
+                   class="guide-card featured-card">
+
+
+                    <div class="card-top">
+
+                        <span class="card-index">01</span>
+
+
+                        <span class="card-arrow">→</span>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <h3>
+
+                            Explore Machine
+
+                            <span>
+                                with MachineLens
+                            </span>
+
+                        </h3>
+
+
+                        <p>
+
+                            Identify machine components using
+                            image capture, image upload and
+                            real-time detection.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="card-action">
+
+                        OPEN MACHINELENS
+
+                        <span>
+                            →
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- =============================================
+                     SPECIFICATIONS
+                     ============================================= -->
+
+                <a href="{{ root }}/specifications"
+                   class="guide-card">
+
+
+                    <div class="card-top">
+
+                        <span class="card-index">02</span>
+
+
+                        <span class="card-arrow">→</span>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <h3>
+
+                            Machine
+
+                            <span>
+                                Specifications
+                            </span>
+
+                        </h3>
+
+
+                        <p>
+
+                            Explore the technical specifications
+                            and important information of this
+                            machine.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="card-action">
+
+                        VIEW SPECIFICATIONS
+
+                        <span>
+                            →
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- =============================================
+                     FUNCTIONS & MAINTENANCE
+                     ============================================= -->
+
+                <a href="{{ root }}/maintenance"
+                   class="guide-card">
+
+
+                    <div class="card-top">
+
+                        <span class="card-index">03</span>
+
+
+                        <span class="card-arrow">→</span>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <h3>
+
+                            Functions &
+
+                            <span>
+                                Maintenance
+                            </span>
+
+                        </h3>
+
+
+                        <p>
+
+                            Understand machine functions,
+                            operation and recommended
+                            maintenance practices.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="card-action">
+
+                        VIEW MAINTENANCE GUIDE
+
+                        <span>
+                            →
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- =============================================
+                     SAFETY
+                     ============================================= -->
+
+                <a href="{{ root }}/safety"
+                   class="guide-card">
+
+
+                    <div class="card-top">
+
+                        <span class="card-index">04</span>
+
+
+                        <span class="card-arrow">→</span>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <h3>
+
+                            Safety &
+
+                            <span>
+                                Precautions
+                            </span>
+
+                        </h3>
+
+
+                        <p>
+
+                            Learn essential safety guidelines
+                            and precautions for machine
+                            operation.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="card-action">
+
+                        VIEW SAFETY GUIDE
+
+                        <span>
+                            →
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         ===================================================== -->
+
+    <script
+        src="{{ root ~ '/static/' ~ ('js/main.js') }}">
+    </script>
+    <script src="{{ root ~ '/static/' ~ ('js/camera.js') }}"></script>
+    <script src="{{ root ~ '/static/' ~ ('js/machine-lens.js') }}"></script>
+
+
+    <script src="{{ root ~ '/static/' ~ ('js/agent-config.js') }}"></script>
+    <script src="{{ root ~ '/static/' ~ ('js/agent-fab.js') }}" defer></script>
+</body>
+
+</html>

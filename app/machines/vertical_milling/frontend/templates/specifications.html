@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link
+    rel="icon"
+    type="image/png"
+    href="{{ root ~ '/static/' ~ ('images/machinelens-favicon.png') }}"
+    >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MachineLens | Specifications | {{ machine.id }}</title>
+
+    <!-- Same global theme used by the whole website -->
+    <link rel="stylesheet" href="{{ root ~ '/static/' ~ ('css/global.css') }}">
+
+    <!-- IMPORTANT:
+         This is the exact header styling used by machine-lens.html.
+         Keeping this stylesheet here makes all four functionality pages
+         use the same MachineLens header. -->
+    <link rel="stylesheet" href="{{ root ~ '/static/' ~ ('css/machine-lens.css') }}">
+
+    <!-- Document-page-specific styling -->
+    <link rel="stylesheet" href="{{ root ~ '/static/' ~ ('css/documents.css') }}">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="ml-header">
+
+        <div class="ml-header-left">
+
+            <a href="{{ root }}/" class="ml-back-btn" aria-label="Back to machine">
+                <span>←</span>
+            </a>
+
+            <div class="ml-brand">
+
+                <img
+                    src="{{ root ~ '/static/' ~ ('images/machinelens-favicon.png') }}"
+                    alt="GCOERC MachineLens"
+                    class="ml-logo"
+                >
+
+                <div class="ml-brand-text">
+                    <span class="ml-brand-name">MachineLens</span>
+                    <span class="ml-brand-subtitle">
+                        GCOERC's Machine Intelligence
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="machine-badge">
+            <span class="status-dot"></span>
+            <span>{{ machine_name }}</span>
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="documents-page">
+
+        <div class="documents-container">
+
+            <section class="documents-header">
+
+                <div class="documents-eyebrow">
+                    MACHINE SPECIFICATIONS
+                </div>
+
+                <h1>
+                    Specifications of
+                    <span>{{ machine.id }}</span>
+                </h1>
+
+                <p>
+                    {{ machine.specification_description }}
+                </p>
+
+            </section>
+
+
+            <!-- ================= DOCUMENT TOOLBAR ================= -->
+
+            <section class="document-toolbar">
+
+                <div class="document-toolbar-left">
+
+                    <span class="document-status-dot"></span>
+
+                    <span class="document-file-name">
+                        Machine_Specifications.pdf
+                    </span>
+
+                </div>
+
+
+                <div class="document-actions">
+
+                    <a
+                        href="{{ root }}/documents/specifications/Machine_Specifications.pdf"
+                        target="_blank"
+                        rel="noopener"
+                        class="document-action"
+                    >
+                        Open PDF
+                    </a>
+
+                    <a
+                        href="{{ root }}/documents/specifications/Machine_Specifications.pdf"
+                        download
+                        class="document-action"
+                    >
+                        Download
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= PDF VIEWER ================= -->
+
+            <section class="document-viewer-card">
+
+                <iframe
+                    class="document-viewer"
+                    src="{{ root }}/documents/specifications/Machine_Specifications.pdf#toolbar=1&navpanes=0&view=FitH"
+                    title="Specifications"
+                ></iframe>
+
+            </section>
+
+
+            <div class="document-footer">
+
+                <span>
+                    <strong>GCOERC's MachineLens</strong>
+                    · {{ machine.id }}
+                </span>
+
+                <span>
+                    Machine document viewer
+                </span>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="{{ root ~ '/static/' ~ ('js/agent-config.js') }}"></script>
+    <script src="{{ root ~ '/static/' ~ ('js/agent-fab.js') }}" defer></script>
+</body>
+</html>
